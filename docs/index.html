@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Desktop Widgets — Lightweight Glass Widgets for Windows</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <main class="container">
+    <header class="hero glass">
+      <div class="badge">Windows · Python 3.14 · PySide6 · Nuitka</div>
+      <h1>Desktop Widgets</h1>
+      <p class="subtitle">
+        A minimal, ultra-transparent glass desktop shell for Windows with
+        centered snap-to-grid editing, multi-monitor support, and hot-swappable
+        compiled widget modules.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/chelitwo/desktop_widgets_releases/releases/latest/download/desktop_widgets_installer.exe">
+          Download Installer (.exe)
+        </a>
+        <a class="btn btn-secondary" href="https://github.com/chelitwo/desktop_widgets_releases/releases/latest/download/desktop_widgets.dist.zip">
+          Portable Archive (.zip)
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/chelitwo/desktop_widgets_releases">
+          View Releases
+        </a>
+      </div>
+    </header>
+
+    <section class="grid">
+      <article class="card glass">
+        <h2>Clear Glass &amp; Themes</h2>
+        <p>Switch live between Clear Glass, Dark Glass, Light Glass, and Midnight directly from the system tray.</p>
+      </article>
+      <article class="card glass">
+        <h2>Centered Snap-to-Grid</h2>
+        <p>Drag widgets onto a perfectly centered screen grid with no awkward edge half-boxes. Drag onto the trash box to hide.</p>
+      </article>
+      <article class="card glass">
+        <h2>Multi-Monitor Ready</h2>
+        <p>Pin widgets to any connected display from the tray menu with automatic clamping if resolution or monitors change.</p>
+      </article>
+      <article class="card glass">
+        <h2>Hot-Swappable Widgets</h2>
+        <p>Each widget compiles into its own Nuitka <code>.pyd</code> module so single widgets can be updated without redownloading the app.</p>
+      </article>
+    </section>
+
+    <section class="widgets-section glass">
+      <h2>Included Widgets</h2>
+      <div class="widget-list">
+        <div class="widget-item">
+          <h3>Weather</h3>
+          <p>Temperature, humidity gauge, and wind compass powered by Open-Meteo — free with no API key required.</p>
+        </div>
+        <div class="widget-item">
+          <h3>BBC World News</h3>
+          <p>Clean scrolling RSS headline reader pulling live updates from the official BBC World News feed.</p>
+        </div>
+        <div class="widget-item">
+          <h3>Bing Wallpaper</h3>
+          <p>Daily wallpaper feed with previous/next navigation and smart caching so wallpapers only update when changed.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="install-note glass">
+      <h2>Updating a Single Widget</h2>
+      <p>
+        Download a <code>widget_&lt;name&gt;.zip</code> from
+        <a href="https://github.com/chelitwo/desktop_widgets_releases/releases/latest">GitHub Releases</a>
+        and extract it into:
+      </p>
+      <pre><code>%APPDATA%\DesktopWidgets\widgets\</code></pre>
+      <p>Restart the app to pick up the updated compiled module automatically.</p>
+    </section>
+
+    <footer>
+      <span>Desktop Widgets by <a href="https://github.com/chelitwo">chelitwo</a></span>
+    </footer>
+  </main>
+</body>
+</html>
