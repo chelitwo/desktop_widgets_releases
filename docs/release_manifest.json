@@ -53,6 +53,17 @@
             "min_app_version": "0.3.0",
             "description": "Open-Meteo temp, humidity & wind (no API key)",
             "pyd_sha256": "c3ccc1a6f7585309d35944c940f7a534cc928f3aabd382a72972d68f12010ba5"
+        },
+        "pomodoro": {
+            "tag": "widget-pomodoro-v1.0.0",
+            "filename": "widget_pomodoro.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/widget-pomodoro-v1.0.0/widget_pomodoro.zip",
+            "sha256": "55d6ef7e7ce12b0256824d35e12abc5e1616dd8aa658da9291d924ce1c9b9ed9",
+            "size": 156284,
+            "version": "1.0.0",
+            "min_app_version": "0.3.0",
+            "description": "Focus & break Pomodoro timer (25/5 min)",
+            "pyd_sha256": "7ac0ac12806e022970e64e031f2918f09edd9d782bc16fe658d77dc8e058ddb1"
         }
     },
     "installer": {
