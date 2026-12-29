@@ -64,6 +64,17 @@
             "min_app_version": "0.3.0",
             "description": "Focus & break Pomodoro timer (25/5 min)",
             "pyd_sha256": "7ac0ac12806e022970e64e031f2918f09edd9d782bc16fe658d77dc8e058ddb1"
+        },
+        "sysmon": {
+            "tag": "widget-sysmon-v1.0.0",
+            "filename": "widget_sysmon.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/widget-sysmon-v1.0.0/widget_sysmon.zip",
+            "sha256": "10470eaadb61a5f36db7a687da039404fc874a53dfb4a3a0b6b749a5d46f6ee0",
+            "size": 158025,
+            "version": "1.0.0",
+            "min_app_version": "0.3.0",
+            "description": "Live CPU & RAM sparkline monitor (zero dependencies)",
+            "pyd_sha256": "950e0f57cccd9c938f4bd6833535b99e01dc349b71b9ee88f438558a5fafeec8"
         }
     },
     "installer": {
