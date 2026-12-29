@@ -22,6 +22,7 @@ Bundled by default in the installer:
 - **Clock** (`v0.4.0`) — Digital clock & date (double-click for seconds)
 
 Available on demand via **Online Catalog**:
+- **Calendar** (`v1.0.0`) — Minimal glass monthly calendar with today highlight & month navigation
 - **Media** (`v1.1.1`) — Windows Now Playing & media controls (zero dependencies)
 - **News** (`v0.4.1`) — BBC World News RSS reader
 - **Pomodoro** (`v1.1.1`) — Focus & break Pomodoro timer (25/5 min)
