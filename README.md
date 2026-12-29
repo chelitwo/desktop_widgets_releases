@@ -4,12 +4,12 @@ A lightweight, transparent glass desktop widget shell for Windows.
 
 - **Website:** https://chelitwo.github.io/desktop_widgets_releases/
 - **Download Installer:** https://github.com/chelitwo/desktop_widgets_releases/releases/latest/download/desktop_widgets_installer.exe
-- **Portable Archive:** https://github.com/chelitwo/desktop_widgets_releases/releases/latest/download/desktop_widgets.dist.zip
 - **Latest Release:** https://github.com/chelitwo/desktop_widgets_releases/releases/latest
 
 ## Features
 - **Clear Glass UI** with live-switchable themes (`Clear Glass`, `Dark Glass`, `Light Glass`, `Midnight`).
 - **Centered snap-to-grid edit mode** with drag-to-reorder and drag-to-trash sidepanel.
+- **Online Widget Catalog** — drag new widgets straight from Edit Mode to install on the fly.
 - **Multi-monitor support** — pin widgets to any display from the system tray.
 - **Hot-swappable widgets** — update individual widgets without redownloading the whole app.
 
@@ -19,10 +19,5 @@ A lightweight, transparent glass desktop widget shell for Windows.
 - **BBC World News** — Scrolling RSS headline reader from the official BBC World News feed.
 - **Bing Wallpaper** — Daily wallpaper switcher with smart caching.
 
-## Updating a Single Widget
-1. Download `widget_<name>.zip` from [GitHub Releases](https://github.com/chelitwo/desktop_widgets_releases/releases/latest).
-2. Extract it into `%APPDATA%\DesktopWidgets\widgets\`.
-3. Restart Desktop Widgets.
-
 ## Note on Distribution
-This public repository hosts only the static website and compiled release binaries.
+This public repository hosts only the static website, `release_manifest.json`, and compiled release binaries.

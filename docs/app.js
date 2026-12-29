@@ -266,6 +266,99 @@
     });
   }
 
+  function formatBytes(bytes) {
+    if (!bytes || bytes <= 0) return "—";
+    if (bytes >= 1024 * 1024) return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+    return `${Math.max(1, Math.round(bytes / 1024))} KB`;
+  }
+
+  async function hydrateFromManifest() {
+    try {
+      const res = await fetch("./release_manifest.json", { cache: "no-store" });
+      if (!res.ok) return;
+      const manifest = await res.json();
+      if (!manifest || typeof manifest !== "object") return;
+
+      const verEl = document.getElementById("app-version");
+      if (verEl && manifest.version) verEl.textContent = `v${manifest.version}`;
+
+      const btnInst = document.getElementById("btn-installer");
+      const szInst = document.getElementById("sz-installer");
+      if (manifest.installer && manifest.installer.url) {
+        if (btnInst) btnInst.href = manifest.installer.url;
+        if (szInst) szInst.textContent = formatBytes(manifest.installer.size);
+      }
+
+      const btnPort = document.getElementById("btn-portable");
+      const szPort = document.getElementById("sz-portable");
+      if (manifest.app && manifest.app.url) {
+        if (btnPort) btnPort.href = manifest.app.url;
+        if (szPort) szPort.textContent = formatBytes(manifest.app.size);
+      }
+
+      const tbody = document.getElementById("spec-tbody");
+      if (tbody) {
+        const rows = [];
+        if (manifest.installer && manifest.installer.url) {
+          rows.push({
+            file: manifest.installer.filename,
+            desc: "Onefile Windows installer (no admin required)",
+            size: formatBytes(manifest.installer.size),
+            url: manifest.installer.url,
+          });
+        }
+        if (manifest.app && manifest.app.url) {
+          rows.push({
+            file: manifest.app.filename,
+            desc: "Portable standalone bundle + all widgets",
+            size: formatBytes(manifest.app.size),
+            url: manifest.app.url,
+          });
+        }
+        if (manifest.widgets && typeof manifest.widgets === "object") {
+          Object.keys(manifest.widgets).sort().forEach((name) => {
+            const w = manifest.widgets[name];
+            if (!w || !w.url) return;
+            rows.push({
+              file: w.filename,
+              desc: w.description || `${name} widget`,
+              size: formatBytes(w.size),
+              url: w.url,
+            });
+          });
+        }
+
+        if (rows.length > 0) {
+          tbody.innerHTML = "";
+          rows.forEach((r) => {
+            const tr = document.createElement("tr");
+            const tdFile = document.createElement("td");
+            const code = document.createElement("code");
+            code.textContent = r.file;
+            tdFile.appendChild(code);
+
+            const tdDesc = document.createElement("td");
+            tdDesc.textContent = r.desc;
+
+            const tdSize = document.createElement("td");
+            tdSize.textContent = r.size;
+
+            const tdLink = document.createElement("td");
+            const a = document.createElement("a");
+            a.href = r.url;
+            a.textContent = "Get";
+            tdLink.appendChild(a);
+
+            tr.append(tdFile, tdDesc, tdSize, tdLink);
+            tbody.appendChild(tr);
+          });
+        }
+      }
+    } catch (_err) {
+      // Keep static fallback when opened offline or via file://
+    }
+  }
+
   window.addEventListener("resize", () => {
     alignAllWidgets();
     drawGrid();
@@ -276,4 +369,5 @@
   setInterval(updateClock, 1000);
   alignAllWidgets();
   drawGrid();
+  hydrateFromManifest();
 })();

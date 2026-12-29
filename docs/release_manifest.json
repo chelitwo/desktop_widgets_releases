@@ -1,0 +1,65 @@
+{
+    "schema_version": 2,
+    "version": "0.3.0",
+    "python_tag": "cp314",
+    "app": {
+        "tag": "v0.3.0",
+        "filename": "desktop_widgets.dist.zip",
+        "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.3.0/desktop_widgets.dist.zip",
+        "sha256": "c77a9ff1ff695c1006f86095b2f7b9793732efc9b85c4009ce97b7216f2510b4",
+        "size": 31283921
+    },
+    "widgets": {
+        "clock": {
+            "tag": "v0.3.0",
+            "filename": "widget_clock.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.3.0/widget_clock.zip",
+            "sha256": "9828024dab64a25ba32c780adda92e7f048ed7737d09b537bc51a3b1257ab550",
+            "size": 128199,
+            "version": "0.3.0",
+            "min_app_version": "0.3.0",
+            "description": "Digital clock & date (double-click for seconds)",
+            "pyd_sha256": "02628df35073f17da223898c94f997b6d7dae4f82ba4d81c90e4ee3f2e09ee4b"
+        },
+        "news": {
+            "tag": "v0.3.0",
+            "filename": "widget_news.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.3.0/widget_news.zip",
+            "sha256": "da2bada813239a87c92a9f3c72fdd33304b55e2555837e05f74e1881d85d4fbf",
+            "size": 141253,
+            "version": "0.3.0",
+            "min_app_version": "0.3.0",
+            "description": "BBC World News RSS reader",
+            "pyd_sha256": "7f764ab2271810908f38f230c700f85bac91ca2fb6ef60aa49b6b6808de2a902"
+        },
+        "wallpaper": {
+            "tag": "v0.3.0",
+            "filename": "widget_wallpaper.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.3.0/widget_wallpaper.zip",
+            "sha256": "065b25f8cc2cf23606c1e5234830db7527caa5dcc44698ecafda5a255531ad12",
+            "size": 130737,
+            "version": "0.3.0",
+            "min_app_version": "0.3.0",
+            "description": "Peapix Bing daily wallpaper switcher",
+            "pyd_sha256": "f13dbb8c39517ed7ab89d4054abeca24708e17b39cbedd9f3b0508cb12d195ee"
+        },
+        "weather": {
+            "tag": "v0.3.0",
+            "filename": "widget_weather.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.3.0/widget_weather.zip",
+            "sha256": "62dc6df7e7a3f82193b92a267b8dcd428f97baaf54de41091749d60bea445d6c",
+            "size": 161622,
+            "version": "0.3.0",
+            "min_app_version": "0.3.0",
+            "description": "Open-Meteo temp, humidity & wind (no API key)",
+            "pyd_sha256": "c3ccc1a6f7585309d35944c940f7a534cc928f3aabd382a72972d68f12010ba5"
+        }
+    },
+    "installer": {
+        "tag": "v0.3.0",
+        "filename": "desktop_widgets_installer.exe",
+        "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.3.0/desktop_widgets_installer.exe",
+        "sha256": "558810d6586a47499c9d7138af349e9ffb7435445038ce3ec8a8aacb077411c2",
+        "size": 21785088
+    }
+}

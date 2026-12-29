@@ -13,7 +13,7 @@
       <a class="brand" href="#">
         <img src="favicon.ico" alt="" width="20" height="20">
         <span>Desktop Widgets</span>
-        <span class="ver">v0.2.0</span>
+        <span class="ver" id="app-version">v0.3.0</span>
       </a>
       <div class="nav-links">
         <a href="#details">Details</a>
@@ -31,11 +31,11 @@
         </p>
       </div>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="https://github.com/chelitwo/desktop_widgets_releases/releases/latest/download/desktop_widgets_installer.exe">
-          Download Installer <span class="meta">20.8 MB</span>
+        <a class="btn btn-primary" id="btn-installer" href="https://github.com/chelitwo/desktop_widgets_releases/releases/latest/download/desktop_widgets_installer.exe">
+          Download Installer <span class="meta" id="sz-installer">20.8 MB</span>
         </a>
-        <a class="btn btn-secondary" href="https://github.com/chelitwo/desktop_widgets_releases/releases/latest/download/desktop_widgets.dist.zip">
-          Portable ZIP <span class="meta">29.8 MB</span>
+        <a class="btn btn-secondary" id="btn-portable" href="https://github.com/chelitwo/desktop_widgets_releases/releases/latest/download/desktop_widgets.dist.zip">
+          Portable ZIP <span class="meta" id="sz-portable">29.8 MB</span>
         </a>
         <div class="req">Windows 10 / 11 (x64) · No Python required · SHA-256 manifest in releases</div>
       </div>
@@ -177,7 +177,7 @@
             <th>Download</th>
           </tr>
         </thead>
-        <tbody>
+        <tbody id="spec-tbody">
           <tr>
             <td><code>desktop_widgets_installer.exe</code></td>
             <td>Onefile Windows installer (no admin required)</td>
