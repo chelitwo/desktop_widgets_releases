@@ -33,15 +33,15 @@
             "pyd_sha256": "7f764ab2271810908f38f230c700f85bac91ca2fb6ef60aa49b6b6808de2a902"
         },
         "wallpaper": {
-            "tag": "v0.3.0",
+            "tag": "widget-wallpaper-v1.1.0",
             "filename": "widget_wallpaper.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.3.0/widget_wallpaper.zip",
-            "sha256": "065b25f8cc2cf23606c1e5234830db7527caa5dcc44698ecafda5a255531ad12",
-            "size": 130737,
-            "version": "0.3.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/widget-wallpaper-v1.1.0/widget_wallpaper.zip",
+            "sha256": "b0457b3fea9f89326f3e5ce22b32ec647e64a30c62483eadea14467e37a8dc0e",
+            "size": 140003,
+            "version": "1.1.0",
             "min_app_version": "0.3.0",
-            "description": "Peapix Bing daily wallpaper switcher",
-            "pyd_sha256": "f13dbb8c39517ed7ab89d4054abeca24708e17b39cbedd9f3b0508cb12d195ee"
+            "description": "Custom wallpaper saver + Bing daily switcher",
+            "pyd_sha256": "b014c77d9a0c4ab5f22aced53610ed8e9356e0fcbfea5c8447259550174f73e5"
         },
         "weather": {
             "tag": "v0.3.0",
