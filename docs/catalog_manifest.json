@@ -3,16 +3,16 @@
     "python_tag": "cp314",
     "widgets": {
         "clock": {
-            "tag": "v0.4.0",
+            "tag": "v0.5.0",
             "filename": "widget_clock.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.4.0/widget_clock.zip",
-            "sha256": "cb76045539a048ce333044a04a8907db81ce793b1288ea268fd1283af8093357",
-            "size": 128022,
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.5.0/widget_clock.zip",
+            "sha256": "e558f47ac9f9df7a3ceb91e19f3ab2aa13301c8f3f52db77e0add29c31fcb082",
+            "size": 128083,
             "version": "0.4.0",
             "min_app_version": "0.4.0",
             "bundled": true,
             "description": "Digital clock & date (double-click for seconds)",
-            "pyd_sha256": "7073020c9b7fc1a83633f439d09b939a400bee4d12834eaca36082d79e54575a"
+            "pyd_sha256": "2a82e73bd2c2e25425ef019757d6cdf28bcfb5319900fc0c428b7e2c0b4cb28e"
         },
         "news": {
             "tag": "v0.4.0",
@@ -22,7 +22,7 @@
             "size": 142301,
             "version": "0.4.0",
             "min_app_version": "0.4.0",
-            "bundled": true,
+            "bundled": false,
             "description": "BBC World News RSS reader",
             "pyd_sha256": "a4e3a1f0f504e8f3c93234cc737343a2a716b5e261c31f2cf004c8776db63030"
         },
@@ -58,7 +58,7 @@
             "size": 141973,
             "version": "1.2.0",
             "min_app_version": "0.4.0",
-            "bundled": true,
+            "bundled": false,
             "description": "Custom wallpaper saver + Bing daily switcher",
             "pyd_sha256": "3116022c3e813c09e10f7bbf3db067b87dc1202b728606d131ad80273c02d540"
         },
@@ -70,7 +70,7 @@
             "size": 165209,
             "version": "0.4.0",
             "min_app_version": "0.4.0",
-            "bundled": true,
+            "bundled": false,
             "description": "Open-Meteo temp, humidity & wind (no API key)",
             "pyd_sha256": "2593cffc26ef4e320a1f93b584fbcd65092a22bd3316616c9bcff6370db8faec"
         }

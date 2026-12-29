@@ -6,7 +6,7 @@
     "size": 142301,
     "version": "0.4.0",
     "min_app_version": "0.4.0",
-    "bundled": true,
+    "bundled": false,
     "description": "BBC World News RSS reader",
     "pyd_sha256": "a4e3a1f0f504e8f3c93234cc737343a2a716b5e261c31f2cf004c8776db63030"
 }

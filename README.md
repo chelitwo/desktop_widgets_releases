@@ -3,8 +3,8 @@
 A lightweight, transparent glass desktop widget shell for Windows.
 
 - **Website:** https://chelitwo.github.io/desktop_widgets_releases/
-- **Download Installer (v0.4.0):** https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.4.0/desktop_widgets_installer.exe
-- **Latest App Release:** https://github.com/chelitwo/desktop_widgets_releases/releases/tag/v0.4.0
+- **Download Installer (v0.5.0):** https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.5.0/desktop_widgets_installer.exe
+- **Latest App Release:** https://github.com/chelitwo/desktop_widgets_releases/releases/tag/v0.5.0
 - **App Manifest:** https://chelitwo.github.io/desktop_widgets_releases/app_manifest.json
 - **Catalog Manifest:** https://chelitwo.github.io/desktop_widgets_releases/catalog_manifest.json
 
@@ -20,13 +20,13 @@ A lightweight, transparent glass desktop widget shell for Windows.
 ## Widgets
 Bundled by default in the installer:
 - **Clock** (`v0.4.0`) — Digital clock & date (double-click for seconds)
-- **News** (`v0.4.0`) — BBC World News RSS reader
-- **Wallpaper** (`v1.2.0`) — Custom wallpaper saver + Bing daily switcher
-- **Weather** (`v0.4.0`) — Open-Meteo temp, humidity & wind (no API key)
 
 Available on demand via **Online Catalog**:
+- **News** (`v0.4.0`) — BBC World News RSS reader
 - **Pomodoro** (`v1.0.0`) — Focus & break Pomodoro timer (25/5 min)
 - **Sysmon** (`v1.0.0`) — Live CPU & RAM sparkline monitor (zero dependencies)
+- **Wallpaper** (`v1.2.0`) — Custom wallpaper saver + Bing daily switcher
+- **Weather** (`v0.4.0`) — Open-Meteo temp, humidity & wind (no API key)
 
 ## Note on Distribution
 This public repository hosts only the static website, split manifests (`app_manifest.json`, `catalog_manifest.json`, `catalog/*.json`), legacy `release_manifest.json`, and compiled release binaries.

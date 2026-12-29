@@ -6,7 +6,7 @@
     "size": 141973,
     "version": "1.2.0",
     "min_app_version": "0.4.0",
-    "bundled": true,
+    "bundled": false,
     "description": "Custom wallpaper saver + Bing daily switcher",
     "pyd_sha256": "3116022c3e813c09e10f7bbf3db067b87dc1202b728606d131ad80273c02d540"
 }
