@@ -22,6 +22,7 @@ Bundled by default in the installer:
 - **Clock** (`v0.4.0`) — Digital clock & date (double-click for seconds)
 
 Available on demand via **Online Catalog**:
+- **Media** (`v1.0.0`) — Windows Now Playing & media controls (zero dependencies)
 - **News** (`v0.4.0`) — BBC World News RSS reader
 - **Pomodoro** (`v1.0.0`) — Focus & break Pomodoro timer (25/5 min)
 - **Sysmon** (`v1.0.0`) — Live CPU & RAM sparkline monitor (zero dependencies)

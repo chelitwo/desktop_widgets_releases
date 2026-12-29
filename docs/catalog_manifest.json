@@ -14,6 +14,18 @@
             "description": "Digital clock & date (double-click for seconds)",
             "pyd_sha256": "2a82e73bd2c2e25425ef019757d6cdf28bcfb5319900fc0c428b7e2c0b4cb28e"
         },
+        "media": {
+            "tag": "widget-media-v1.0.0",
+            "filename": "widget_media.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/widget-media-v1.0.0/widget_media.zip",
+            "sha256": "6a38d0a524f50d1ab72e9eb035769998e25acacc8e50f1276de8a02ded1776df",
+            "size": 203760,
+            "version": "1.0.0",
+            "min_app_version": "0.4.0",
+            "bundled": false,
+            "description": "Windows Now Playing & media controls (zero dependencies)",
+            "pyd_sha256": "a85dbed1d16f6ceca7bf453d6a3ca15f38bac82a1a567208b9453c97b17c8ef6"
+        },
         "news": {
             "tag": "v0.4.0",
             "filename": "widget_news.zip",
