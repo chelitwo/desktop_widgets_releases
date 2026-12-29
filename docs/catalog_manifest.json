@@ -3,28 +3,28 @@
     "python_tag": "cp314",
     "widgets": {
         "clock": {
-            "tag": "v0.5.0",
+            "tag": "v0.6.0",
             "filename": "widget_clock.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.5.0/widget_clock.zip",
-            "sha256": "e558f47ac9f9df7a3ceb91e19f3ab2aa13301c8f3f52db77e0add29c31fcb082",
-            "size": 128083,
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.6.0/widget_clock.zip",
+            "sha256": "2e90113618e1e7ecab1a97b343cca1b4ea8cfd7dd21ffa524f9b5fed93d79299",
+            "size": 128080,
             "version": "0.4.0",
             "min_app_version": "0.4.0",
             "bundled": true,
             "description": "Digital clock & date (double-click for seconds)",
-            "pyd_sha256": "2a82e73bd2c2e25425ef019757d6cdf28bcfb5319900fc0c428b7e2c0b4cb28e"
+            "pyd_sha256": "1f34dc0bb9efbe0005fa5101512028e5b1a5e11763118fd26141de8f6190a5ce"
         },
         "media": {
-            "tag": "widget-media-v1.0.0",
+            "tag": "v0.6.0",
             "filename": "widget_media.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/widget-media-v1.0.0/widget_media.zip",
-            "sha256": "6a38d0a524f50d1ab72e9eb035769998e25acacc8e50f1276de8a02ded1776df",
-            "size": 203760,
-            "version": "1.0.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.6.0/widget_media.zip",
+            "sha256": "f212b866941716c833d6dbe0e05fc875351d86beb40b4a4e9ef6919d4306a0b3",
+            "size": 218559,
+            "version": "1.1.0",
             "min_app_version": "0.4.0",
             "bundled": false,
             "description": "Windows Now Playing & media controls (zero dependencies)",
-            "pyd_sha256": "a85dbed1d16f6ceca7bf453d6a3ca15f38bac82a1a567208b9453c97b17c8ef6"
+            "pyd_sha256": "dbdb83a43fe62973040d8e3018a7e4012db754fbdc6631ca95752199d2f49e8a"
         },
         "news": {
             "tag": "v0.4.0",
@@ -39,40 +39,40 @@
             "pyd_sha256": "a4e3a1f0f504e8f3c93234cc737343a2a716b5e261c31f2cf004c8776db63030"
         },
         "pomodoro": {
-            "tag": "widget-pomodoro-v1.0.0",
+            "tag": "v0.6.0",
             "filename": "widget_pomodoro.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/widget-pomodoro-v1.0.0/widget_pomodoro.zip",
-            "sha256": "55d6ef7e7ce12b0256824d35e12abc5e1616dd8aa658da9291d924ce1c9b9ed9",
-            "size": 156284,
-            "version": "1.0.0",
-            "min_app_version": "0.3.0",
-            "bundled": false,
-            "description": "Focus & break Pomodoro timer (25/5 min)",
-            "pyd_sha256": "7ac0ac12806e022970e64e031f2918f09edd9d782bc16fe658d77dc8e058ddb1"
-        },
-        "sysmon": {
-            "tag": "widget-sysmon-v1.0.0",
-            "filename": "widget_sysmon.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/widget-sysmon-v1.0.0/widget_sysmon.zip",
-            "sha256": "10470eaadb61a5f36db7a687da039404fc874a53dfb4a3a0b6b749a5d46f6ee0",
-            "size": 158025,
-            "version": "1.0.0",
-            "min_app_version": "0.3.0",
-            "description": "Live CPU & RAM sparkline monitor (zero dependencies)",
-            "pyd_sha256": "950e0f57cccd9c938f4bd6833535b99e01dc349b71b9ee88f438558a5fafeec8",
-            "bundled": false
-        },
-        "wallpaper": {
-            "tag": "v0.4.0",
-            "filename": "widget_wallpaper.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.4.0/widget_wallpaper.zip",
-            "sha256": "5b323f7bc484c361b1ee071bbe5c38c39a3eebe9231960eecf0a8c648663695d",
-            "size": 141973,
-            "version": "1.2.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.6.0/widget_pomodoro.zip",
+            "sha256": "62bf1cb737eb513dee4d0d7e1b49c227344b35dafef1721644ec600cfcaf9650",
+            "size": 157161,
+            "version": "1.1.0",
             "min_app_version": "0.4.0",
             "bundled": false,
-            "description": "Custom wallpaper saver + Bing daily switcher",
-            "pyd_sha256": "3116022c3e813c09e10f7bbf3db067b87dc1202b728606d131ad80273c02d540"
+            "description": "Focus & break Pomodoro timer (25/5 min)",
+            "pyd_sha256": "0ddb5f0dfed1f8445c1f11d784bdf9edab8eb4ac08c1e7b698c31511ba8973cd"
+        },
+        "sysmon": {
+            "tag": "v0.6.0",
+            "filename": "widget_sysmon.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.6.0/widget_sysmon.zip",
+            "sha256": "64c0517b736b0750a730240fb4c86fec34765a5c873bde752b68e22d7a058793",
+            "size": 159054,
+            "version": "1.1.0",
+            "min_app_version": "0.4.0",
+            "bundled": false,
+            "description": "Live CPU & RAM sparkline monitor (zero dependencies)",
+            "pyd_sha256": "795573c738f2c216fd9de62b36693da1eb9edef7e9c22ea19c13657dbd538477"
+        },
+        "wallpaper": {
+            "tag": "v0.6.0",
+            "filename": "widget_wallpaper.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.6.0/widget_wallpaper.zip",
+            "sha256": "000a0ac3a30e60b86f95ca2b03e8ed46649629df5e18fe786d20079cce5a5166",
+            "size": 134814,
+            "version": "1.3.0",
+            "min_app_version": "0.5.0",
+            "bundled": false,
+            "description": "Quick desktop remote for the built-in Wallpaper Manager",
+            "pyd_sha256": "e3c6ed0dec420a2c3084d7fc42db3803dbec668d113051c3ed62d99d07fdc0b5"
         },
         "weather": {
             "tag": "v0.4.0",

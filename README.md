@@ -3,8 +3,8 @@
 A lightweight, transparent glass desktop widget shell for Windows.
 
 - **Website:** https://chelitwo.github.io/desktop_widgets_releases/
-- **Download Installer (v0.5.0):** https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.5.0/desktop_widgets_installer.exe
-- **Latest App Release:** https://github.com/chelitwo/desktop_widgets_releases/releases/tag/v0.5.0
+- **Download Installer (v0.6.0):** https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.6.0/desktop_widgets_installer.exe
+- **Latest App Release:** https://github.com/chelitwo/desktop_widgets_releases/releases/tag/v0.6.0
 - **App Manifest:** https://chelitwo.github.io/desktop_widgets_releases/app_manifest.json
 - **Catalog Manifest:** https://chelitwo.github.io/desktop_widgets_releases/catalog_manifest.json
 
@@ -22,11 +22,11 @@ Bundled by default in the installer:
 - **Clock** (`v0.4.0`) — Digital clock & date (double-click for seconds)
 
 Available on demand via **Online Catalog**:
-- **Media** (`v1.0.0`) — Windows Now Playing & media controls (zero dependencies)
+- **Media** (`v1.1.0`) — Windows Now Playing & media controls (zero dependencies)
 - **News** (`v0.4.0`) — BBC World News RSS reader
-- **Pomodoro** (`v1.0.0`) — Focus & break Pomodoro timer (25/5 min)
-- **Sysmon** (`v1.0.0`) — Live CPU & RAM sparkline monitor (zero dependencies)
-- **Wallpaper** (`v1.2.0`) — Custom wallpaper saver + Bing daily switcher
+- **Pomodoro** (`v1.1.0`) — Focus & break Pomodoro timer (25/5 min)
+- **Sysmon** (`v1.1.0`) — Live CPU & RAM sparkline monitor (zero dependencies)
+- **Wallpaper** (`v1.3.0`) — Quick desktop remote for the built-in Wallpaper Manager
 - **Weather** (`v0.4.0`) — Open-Meteo temp, humidity & wind (no API key)
 
 ## Note on Distribution

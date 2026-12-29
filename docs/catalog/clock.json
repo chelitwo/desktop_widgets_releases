@@ -1,12 +1,12 @@
 {
-    "tag": "v0.5.0",
+    "tag": "v0.6.0",
     "filename": "widget_clock.zip",
-    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.5.0/widget_clock.zip",
-    "sha256": "e558f47ac9f9df7a3ceb91e19f3ab2aa13301c8f3f52db77e0add29c31fcb082",
-    "size": 128083,
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.6.0/widget_clock.zip",
+    "sha256": "2e90113618e1e7ecab1a97b343cca1b4ea8cfd7dd21ffa524f9b5fed93d79299",
+    "size": 128080,
     "version": "0.4.0",
     "min_app_version": "0.4.0",
     "bundled": true,
     "description": "Digital clock & date (double-click for seconds)",
-    "pyd_sha256": "2a82e73bd2c2e25425ef019757d6cdf28bcfb5319900fc0c428b7e2c0b4cb28e"
+    "pyd_sha256": "1f34dc0bb9efbe0005fa5101512028e5b1a5e11763118fd26141de8f6190a5ce"
 }
