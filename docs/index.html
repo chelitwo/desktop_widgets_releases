@@ -3,87 +3,215 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Desktop Widgets — Lightweight Glass Widgets for Windows</title>
+  <title>Desktop Widgets</title>
   <link rel="icon" href="favicon.ico">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="bg-orb orb-1"></div>
-  <div class="bg-orb orb-2"></div>
+  <div class="page">
+    <nav class="topbar">
+      <a class="brand" href="#">
+        <img src="favicon.ico" alt="" width="20" height="20">
+        <span>Desktop Widgets</span>
+        <span class="ver">v0.1.0</span>
+      </a>
+      <div class="nav-links">
+        <a href="#details">Details</a>
+        <a href="#updates">Widget Updates</a>
+        <a href="https://github.com/chelitwo/desktop_widgets_releases/releases">Releases</a>
+      </div>
+    </nav>
 
-  <main class="container">
-    <header class="hero glass">
-      <div class="badge">Windows · Python 3.14 · PySide6 · Nuitka</div>
-      <h1>Desktop Widgets</h1>
-      <p class="subtitle">
-        A minimal, ultra-transparent glass desktop shell for Windows with
-        centered snap-to-grid editing, multi-monitor support, and hot-swappable
-        compiled widget modules.
-      </p>
-      <div class="actions">
+    <header class="hero">
+      <div class="hero-copy">
+        <h1>Transparent glass widgets for Windows.</h1>
+        <p class="lead">
+          Native Qt desktop shell compiled with Nuitka. Single-monitor pinning,
+          centered snap-to-grid editing, and 150 KB hot-swappable widget modules.
+        </p>
+      </div>
+      <div class="hero-cta">
         <a class="btn btn-primary" href="https://github.com/chelitwo/desktop_widgets_releases/releases/latest/download/desktop_widgets_installer.exe">
-          Download Installer (.exe)
+          Download Installer <span class="meta">20.8 MB</span>
         </a>
         <a class="btn btn-secondary" href="https://github.com/chelitwo/desktop_widgets_releases/releases/latest/download/desktop_widgets.dist.zip">
-          Portable Archive (.zip)
+          Portable ZIP <span class="meta">29.6 MB</span>
         </a>
-        <a class="btn btn-ghost" href="https://github.com/chelitwo/desktop_widgets_releases">
-          View Releases
-        </a>
+        <div class="req">Windows 10 / 11 (x64) · No Python required · SHA-256 manifest in releases</div>
       </div>
     </header>
 
-    <section class="grid">
-      <article class="card glass">
-        <h2>Clear Glass &amp; Themes</h2>
-        <p>Switch live between Clear Glass, Dark Glass, Light Glass, and Midnight directly from the system tray.</p>
-      </article>
-      <article class="card glass">
-        <h2>Centered Snap-to-Grid</h2>
-        <p>Drag widgets onto a perfectly centered screen grid with no awkward edge half-boxes. Drag onto the trash box to hide.</p>
-      </article>
-      <article class="card glass">
-        <h2>Multi-Monitor Ready</h2>
-        <p>Pin widgets to any connected display from the tray menu with automatic clamping if resolution or monitors change.</p>
-      </article>
-      <article class="card glass">
-        <h2>Hot-Swappable Widgets</h2>
-        <p>Each widget compiles into its own Nuitka <code>.pyd</code> module so single widgets can be updated without redownloading the app.</p>
-      </article>
-    </section>
+    <section class="stage-wrap" aria-label="Interactive desktop preview">
+      <div class="stage-bar">
+        <div class="stage-hint">
+          <span class="dot" id="mode-dot"></span>
+          <span id="stage-status">Live preview — toggle <strong>Edit Layout</strong> to drag widgets on the centered 20px grid.</span>
+        </div>
+        <div class="stage-controls">
+          <div class="theme-group" role="group" aria-label="Widget theme">
+            <button type="button" class="ctrl active" data-theme="clear_glass">Clear</button>
+            <button type="button" class="ctrl" data-theme="dark_glass">Dark</button>
+            <button type="button" class="ctrl" data-theme="light_glass">Light</button>
+            <button type="button" class="ctrl" data-theme="midnight">Midnight</button>
+          </div>
+          <button type="button" class="ctrl ctrl-edit" id="edit-toggle" aria-pressed="false">Edit Layout</button>
+        </div>
+      </div>
 
-    <section class="widgets-section glass">
-      <h2>Included Widgets</h2>
-      <div class="widget-list">
-        <div class="widget-item">
-          <h3>Weather</h3>
-          <p>Temperature, humidity gauge, and wind compass powered by Open-Meteo — free with no API key required.</p>
+      <div class="desktop" id="desktop" data-theme="clear_glass" data-wall="0">
+        <div class="wallpaper" id="wallpaper"></div>
+        <canvas class="grid-canvas" id="grid-canvas"></canvas>
+
+        <!-- Weather Widget -->
+        <div class="dw-widget dw-weather" data-widget="weather" style="left: 40px; top: 40px; width: 240px; height: 200px;">
+          <div class="wx-city">Stuttgart</div>
+          <div class="wx-temp">14°C (partly cloudy)</div>
+          <div class="wx-gauges">
+            <svg viewBox="0 0 100 100" class="gauge" aria-label="Humidity 62">
+              <circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="2" opacity="0.9"/>
+              <path d="M 50 8 A 42 42 0 1 1 21.3 80.7" fill="none" stroke="#00d8ff" stroke-width="4" stroke-linecap="round"/>
+              <text x="50" y="47" text-anchor="middle" fill="currentColor" font-size="11" font-family="Cascadia Code, Consolas, monospace">Humidity</text>
+              <text x="50" y="63" text-anchor="middle" fill="currentColor" font-size="13" font-family="Cascadia Code, Consolas, monospace">62</text>
+            </svg>
+            <svg viewBox="0 0 100 100" class="gauge" aria-label="Wind 12 from 215 degrees">
+              <circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="2" opacity="0.9"/>
+              <text x="77" y="54" text-anchor="middle" fill="currentColor" font-size="9" font-family="Cascadia Code, Consolas, monospace">N</text>
+              <text x="50" y="25" text-anchor="middle" fill="currentColor" font-size="9" font-family="Cascadia Code, Consolas, monospace">E</text>
+              <text x="23" y="54" text-anchor="middle" fill="currentColor" font-size="9" font-family="Cascadia Code, Consolas, monospace">S</text>
+              <text x="50" y="81" text-anchor="middle" fill="currentColor" font-size="9" font-family="Cascadia Code, Consolas, monospace">W</text>
+              <g transform="translate(50 50) rotate(-215)">
+                <line x1="0" y1="0" x2="0" y2="-32" stroke="#ff4040" stroke-width="2.6"/>
+                <polygon points="0,-34 -5,-24 5,-24" fill="#ff4040"/>
+              </g>
+              <text x="50" y="47" text-anchor="middle" fill="currentColor" font-size="11" font-family="Cascadia Code, Consolas, monospace">Wind</text>
+              <text x="50" y="63" text-anchor="middle" fill="currentColor" font-size="13" font-family="Cascadia Code, Consolas, monospace">12</text>
+            </svg>
+          </div>
         </div>
-        <div class="widget-item">
-          <h3>BBC World News</h3>
-          <p>Clean scrolling RSS headline reader pulling live updates from the official BBC World News feed.</p>
+
+        <!-- BBC World News Widget -->
+        <div class="dw-widget dw-news" data-widget="news" style="left: 300px; top: 40px; width: 380px; height: 220px;">
+          <div class="news-header">BBC World News</div>
+          <ol class="news-list">
+            <li><a href="https://feeds.bbci.co.uk/news/world/rss.xml" target="_blank" rel="noopener">Global climate talks reach new grid-storage milestone</a></li>
+            <li><a href="https://feeds.bbci.co.uk/news/world/rss.xml" target="_blank" rel="noopener">European rail operators expand overnight sleeper routes</a></li>
+            <li><a href="https://feeds.bbci.co.uk/news/world/rss.xml" target="_blank" rel="noopener">Deep-sea observatory captures rare hydrothermal bloom</a></li>
+            <li><a href="https://feeds.bbci.co.uk/news/world/rss.xml" target="_blank" rel="noopener">International team tests optical satellite relay link</a></li>
+            <li><a href="https://feeds.bbci.co.uk/news/world/rss.xml" target="_blank" rel="noopener">Nordic cities publish open winter transit dataset</a></li>
+            <li><a href="https://feeds.bbci.co.uk/news/world/rss.xml" target="_blank" rel="noopener">Archaeologists map submerged harbor off Sicily</a></li>
+          </ol>
         </div>
-        <div class="widget-item">
-          <h3>Bing Wallpaper</h3>
-          <p>Daily wallpaper feed with previous/next navigation and smart caching so wallpapers only update when changed.</p>
+
+        <!-- Bing Wallpaper Widget -->
+        <div class="dw-widget dw-wall" data-widget="wallpaper" style="left: 40px; top: 260px; width: 240px; height: 180px;">
+          <div class="wall-title">Bing Wallpaper</div>
+          <div class="wall-info" id="wall-caption">Alpine Dusk — click arrows to switch desktop backdrop</div>
+          <div class="wall-nav">
+            <button type="button" id="wall-prev" aria-label="Previous wallpaper">&larr;</button>
+            <button type="button" id="wall-next" aria-label="Next wallpaper">&rarr;</button>
+          </div>
+        </div>
+
+        <!-- Simulated Windows Taskbar -->
+        <div class="taskbar">
+          <div class="taskbar-left">
+            <span class="tb-coords" id="grid-readout">grid: 20px · centered</span>
+          </div>
+          <div class="taskbar-center">
+            <span class="tb-win" aria-hidden="true"></span>
+            <span class="tb-dot active"></span>
+            <span class="tb-dot"></span>
+          </div>
+          <div class="taskbar-right">
+            <img src="favicon.ico" alt="Tray icon" width="14" height="14" title="Desktop Widgets tray icon">
+            <span id="clock">12:00</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="install-note glass">
-      <h2>Updating a Single Widget</h2>
-      <p>
-        Download a <code>widget_&lt;name&gt;.zip</code> from
-        <a href="https://github.com/chelitwo/desktop_widgets_releases/releases/latest">GitHub Releases</a>
-        and extract it into:
-      </p>
-      <pre><code>%APPDATA%\DesktopWidgets\widgets\</code></pre>
-      <p>Restart the app to pick up the updated compiled module automatically.</p>
+    <section class="details" id="details">
+      <div class="detail-col">
+        <h2>Why not Electron?</h2>
+        <p>
+          Compiled with <strong>Nuitka 4.4</strong> on <strong>Python 3.14</strong> using only
+          <code>PySide6_Essentials</code> and <code>PySide6_Addons</code>. No Chromium, no WebEngine,
+          no bundled PDF runtime — just native Qt widgets on the desktop.
+        </p>
+      </div>
+      <div class="detail-col">
+        <h2>Layout &amp; Monitors</h2>
+        <p>
+          The edit grid centers whole <code>20px</code> cells on your monitor's available geometry so
+          there are never partial cells along the edge. Pin widgets to any display from the tray menu;
+          unplugging a monitor safely clamps widgets back onto the primary screen.
+        </p>
+      </div>
+      <div class="detail-col">
+        <h2>Clean File Layout</h2>
+        <p>
+          App binaries install to <code>%LOCALAPPDATA%\DesktopWidgets\app\</code>. Your layout,
+          wallpaper cache, logs, and custom widget modules live in
+          <code>%APPDATA%\DesktopWidgets\</code> so app updates never wipe your setup.
+        </p>
+      </div>
     </section>
 
-    <footer>
-      <span>Desktop Widgets by <a href="https://github.com/chelitwo">chelitwo</a></span>
+    <section class="updates" id="updates">
+      <div class="updates-head">
+        <h2>Hot-Swappable Modules</h2>
+        <p>Every widget ships as its own compiled <code>.pyd</code> archive. Drop an updated zip into <code>%APPDATA%\DesktopWidgets\widgets\</code> and restart.</p>
+      </div>
+      <table class="spec-table">
+        <thead>
+          <tr>
+            <th>Artifact</th>
+            <th>Contents</th>
+            <th>Size</th>
+            <th>Download</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>desktop_widgets_installer.exe</code></td>
+            <td>Onefile Windows installer (no admin required)</td>
+            <td>20.8 MB</td>
+            <td><a href="https://github.com/chelitwo/desktop_widgets_releases/releases/latest/download/desktop_widgets_installer.exe">Get</a></td>
+          </tr>
+          <tr>
+            <td><code>desktop_widgets.dist.zip</code></td>
+            <td>Portable standalone bundle + all widgets</td>
+            <td>29.6 MB</td>
+            <td><a href="https://github.com/chelitwo/desktop_widgets_releases/releases/latest/download/desktop_widgets.dist.zip">Get</a></td>
+          </tr>
+          <tr>
+            <td><code>widget_weather.zip</code></td>
+            <td>Open-Meteo temp, humidity &amp; wind (no API key)</td>
+            <td>158 KB</td>
+            <td><a href="https://github.com/chelitwo/desktop_widgets_releases/releases/latest/download/widget_weather.zip">Get</a></td>
+          </tr>
+          <tr>
+            <td><code>widget_news.zip</code></td>
+            <td>BBC World News RSS reader</td>
+            <td>138 KB</td>
+            <td><a href="https://github.com/chelitwo/desktop_widgets_releases/releases/latest/download/widget_news.zip">Get</a></td>
+          </tr>
+          <tr>
+            <td><code>widget_wallpaper.zip</code></td>
+            <td>Peapix Bing daily wallpaper switcher</td>
+            <td>128 KB</td>
+            <td><a href="https://github.com/chelitwo/desktop_widgets_releases/releases/latest/download/widget_wallpaper.zip">Get</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer class="footer">
+      <span>Built by <a href="https://github.com/chelitwo">chelitwo</a> · ABI <code>cp314</code></span>
+      <a href="https://github.com/chelitwo/desktop_widgets_releases/releases">All releases &amp; checksums</a>
     </footer>
-  </main>
+  </div>
+
+  <script src="app.js"></script>
 </body>
 </html>
