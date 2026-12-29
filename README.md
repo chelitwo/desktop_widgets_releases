@@ -23,6 +23,7 @@ Bundled by default in the installer:
 
 Available on demand via **Online Catalog**:
 - **Calendar** (`v1.0.2`) — Minimal glass monthly calendar with today highlight & month navigation
+- **Counter** (`v1.0.0`) — Minimal glass tally counter with persistent count & custom title
 - **Media** (`v1.1.2`) — Windows Now Playing & media controls (zero dependencies)
 - **Netmon** (`v1.0.0`) — Pure-Win32 live download & upload sparklines with session totals
 - **News** (`v0.4.2`) — BBC World News RSS reader
