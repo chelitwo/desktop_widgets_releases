@@ -9,9 +9,9 @@ A lightweight, transparent glass desktop widget shell for Windows.
 - **Catalog Manifest:** https://chelitwo.github.io/desktop_widgets_releases/catalog_manifest.json
 
 ## Features
-- **Clear Glass UI** with live-switchable themes (`Clear Glass`, `Dark Glass`, `Light Glass`, `Midnight`), custom accent colors, and wallpaper accent matching.
+- **True Glass UI & Blur Engine** with live-switchable presets (`Crystal`, `Clear Glass`, `Dark Glass`, `Light Frost`, plus saveable `Custom`), live Blur / Opacity / Border sliders, and wallpaper accent matching.
 - **Companion Settings Window** — open straight from the system tray icon (zero extra binary footprint).
-- **Centered snap-to-grid edit mode** with configurable grid size, drag-to-reorder, and drag-to-trash sidepanel.
+- **Centered snap-to-grid edit mode** with configurable grid size, drag-to-reorder, and Edit Mode pill & drawer.
 - **Online Widget Catalog** — drag new widgets straight from Edit Mode or install them from Settings to download, verify, and load on the fly.
 - **Selective Auto-Update** — tray toggle keeps installed widgets and the main app up to date automatically.
 - **Multi-monitor support** — pin widgets to any display from Settings or the system tray.
@@ -25,9 +25,10 @@ Available on demand via **Online Catalog**:
 - **Media** (`v1.1.0`) — Windows Now Playing & media controls (zero dependencies)
 - **News** (`v0.4.0`) — BBC World News RSS reader
 - **Pomodoro** (`v1.1.0`) — Focus & break Pomodoro timer (25/5 min)
+- **Sunmoon** (`v1.0.0`) — Daylight arc, sunrise/sunset, golden hour & live moon phase
 - **Sysmon** (`v1.1.0`) — Live CPU & RAM sparkline monitor (zero dependencies)
 - **Wallpaper** (`v1.3.0`) — Quick desktop remote for the built-in Wallpaper Manager
 - **Weather** (`v0.4.0`) — Open-Meteo temp, humidity & wind (no API key)
 
 ## Note on Distribution
-This public repository hosts only the static website, split manifests (`app_manifest.json`, `catalog_manifest.json`, `catalog/*.json`), legacy `release_manifest.json`, and compiled release binaries.
+This public repository hosts only the static website, split manifests (`app_manifest.json`, `catalog_manifest.json`, `catalog/*.json`), and compiled release binaries.

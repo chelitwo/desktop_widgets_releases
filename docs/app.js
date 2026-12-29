@@ -289,16 +289,8 @@
         fetchJsonOrNull("./app_manifest.json"),
         fetchJsonOrNull("./catalog_manifest.json"),
       ]);
-      let appManifest = appResult.status === "fulfilled" ? appResult.value : null;
-      let catalogManifest = catResult.status === "fulfilled" ? catResult.value : null;
-
-      if (!appManifest || !catalogManifest) {
-        const legacy = await fetchJsonOrNull("./release_manifest.json");
-        if (legacy) {
-          if (!appManifest) appManifest = legacy;
-          if (!catalogManifest) catalogManifest = legacy;
-        }
-      }
+      const appManifest = appResult.status === "fulfilled" ? appResult.value : null;
+      const catalogManifest = catResult.status === "fulfilled" ? catResult.value : null;
 
       if (!appManifest && !catalogManifest) return;
 
