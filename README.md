@@ -28,7 +28,7 @@ Available on demand via **Online Catalog**:
 - **Sunmoon** (`v1.0.0`) — Daylight arc, sunrise/sunset, golden hour & live moon phase
 - **Sysmon** (`v1.2.0`) — Live CPU, RAM, disk & uptime monitor (zero dependencies)
 - **Wallpaper** (`v1.3.1`) — Quick desktop remote for the built-in Wallpaper Manager
-- **Weather** (`v0.4.0`) — Open-Meteo temp, humidity & wind (no API key)
+- **Weather** (`v0.4.1`) — Open-Meteo temp, humidity & wind (no API key)
 
 ## Note on Distribution
 This public repository hosts only the static website, split manifests (`app_manifest.json`, `catalog_manifest.json`, `catalog/*.json`), and compiled release binaries.
