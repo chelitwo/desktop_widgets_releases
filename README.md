@@ -23,7 +23,7 @@ Bundled by default in the installer:
 
 Available on demand via **Online Catalog**:
 - **Media** (`v1.1.0`) — Windows Now Playing & media controls (zero dependencies)
-- **News** (`v0.4.0`) — BBC World News RSS reader
+- **News** (`v0.4.1`) — BBC World News RSS reader
 - **Pomodoro** (`v1.1.0`) — Focus & break Pomodoro timer (25/5 min)
 - **Sunmoon** (`v1.0.0`) — Daylight arc, sunrise/sunset, golden hour & live moon phase
 - **Sysmon** (`v1.2.0`) — Live CPU, RAM, disk & uptime monitor (zero dependencies)
