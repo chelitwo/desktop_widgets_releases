@@ -14,6 +14,7 @@ A lightweight, transparent glass desktop widget shell for Windows.
 - **Hot-swappable widgets** — update individual widgets without redownloading the whole app.
 
 ## Included Widgets
+- **Clock** — Digital clock & localized date (double-click to toggle seconds).
 - **Weather** — Open-Meteo (free, no API key required) temperature, humidity gauge, and wind compass.
 - **BBC World News** — Scrolling RSS headline reader from the official BBC World News feed.
 - **Bing Wallpaper** — Daily wallpaper switcher with smart caching.

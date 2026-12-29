@@ -470,6 +470,26 @@ code {
   background: rgba(0, 191, 255, 0.42);
 }
 
+/* Clock widget */
+.dw-clock {
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+}
+
+.clk-time {
+  font-family: var(--mono);
+  font-size: 38px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+.clk-date {
+  font-size: 12px;
+  opacity: 0.78;
+}
+
 /* Taskbar */
 .taskbar {
   position: absolute;

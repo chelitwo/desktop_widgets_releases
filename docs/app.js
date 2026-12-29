@@ -10,6 +10,10 @@
   const stageStatus = document.getElementById("stage-status");
   const gridReadout = document.getElementById("grid-readout");
   const clockEl = document.getElementById("clock");
+  const clkTimeEl = document.getElementById("clk-time");
+  const clkDateEl = document.getElementById("clk-date");
+  const clkWidget = document.querySelector(".dw-clock");
+  let showSeconds = false;
 
   const WALLPAPERS = [
     {
@@ -238,7 +242,28 @@
     const now = new Date();
     const hh = String(now.getHours()).padStart(2, "0");
     const mm = String(now.getMinutes()).padStart(2, "0");
+    const ss = String(now.getSeconds()).padStart(2, "0");
     clockEl.textContent = `${hh}:${mm}`;
+    if (clkTimeEl) {
+      clkTimeEl.textContent = showSeconds ? `${hh}:${mm}:${ss}` : `${hh}:${mm}`;
+    }
+    if (clkDateEl) {
+      clkDateEl.textContent = now.toLocaleDateString(undefined, {
+        weekday: "short",
+        day: "numeric",
+        month: "short",
+        year: "numeric",
+      });
+    }
+  }
+
+  if (clkWidget) {
+    clkWidget.addEventListener("dblclick", (e) => {
+      if (editing) return;
+      e.preventDefault();
+      showSeconds = !showSeconds;
+      updateClock();
+    });
   }
 
   window.addEventListener("resize", () => {
@@ -248,7 +273,7 @@
 
   setWallpaper(0);
   updateClock();
-  setInterval(updateClock, 30000);
+  setInterval(updateClock, 1000);
   alignAllWidgets();
   drawGrid();
 })();
