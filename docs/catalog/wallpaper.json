@@ -1,0 +1,12 @@
+{
+    "tag": "v0.4.0",
+    "filename": "widget_wallpaper.zip",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.4.0/widget_wallpaper.zip",
+    "sha256": "5b323f7bc484c361b1ee071bbe5c38c39a3eebe9231960eecf0a8c648663695d",
+    "size": 141973,
+    "version": "1.2.0",
+    "min_app_version": "0.4.0",
+    "bundled": true,
+    "description": "Custom wallpaper saver + Bing daily switcher",
+    "pyd_sha256": "3116022c3e813c09e10f7bbf3db067b87dc1202b728606d131ad80273c02d540"
+}

@@ -1,0 +1,78 @@
+{
+    "schema_version": 3,
+    "python_tag": "cp314",
+    "widgets": {
+        "clock": {
+            "tag": "v0.4.0",
+            "filename": "widget_clock.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.4.0/widget_clock.zip",
+            "sha256": "cb76045539a048ce333044a04a8907db81ce793b1288ea268fd1283af8093357",
+            "size": 128022,
+            "version": "0.4.0",
+            "min_app_version": "0.4.0",
+            "bundled": true,
+            "description": "Digital clock & date (double-click for seconds)",
+            "pyd_sha256": "7073020c9b7fc1a83633f439d09b939a400bee4d12834eaca36082d79e54575a"
+        },
+        "news": {
+            "tag": "v0.4.0",
+            "filename": "widget_news.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.4.0/widget_news.zip",
+            "sha256": "d2844babf776f485e5db57ca7670472913c9ac098c0f14e42b2041e2e5860dc5",
+            "size": 142301,
+            "version": "0.4.0",
+            "min_app_version": "0.4.0",
+            "bundled": true,
+            "description": "BBC World News RSS reader",
+            "pyd_sha256": "a4e3a1f0f504e8f3c93234cc737343a2a716b5e261c31f2cf004c8776db63030"
+        },
+        "pomodoro": {
+            "tag": "widget-pomodoro-v1.0.0",
+            "filename": "widget_pomodoro.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/widget-pomodoro-v1.0.0/widget_pomodoro.zip",
+            "sha256": "55d6ef7e7ce12b0256824d35e12abc5e1616dd8aa658da9291d924ce1c9b9ed9",
+            "size": 156284,
+            "version": "1.0.0",
+            "min_app_version": "0.3.0",
+            "bundled": false,
+            "description": "Focus & break Pomodoro timer (25/5 min)",
+            "pyd_sha256": "7ac0ac12806e022970e64e031f2918f09edd9d782bc16fe658d77dc8e058ddb1"
+        },
+        "sysmon": {
+            "tag": "widget-sysmon-v1.0.0",
+            "filename": "widget_sysmon.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/widget-sysmon-v1.0.0/widget_sysmon.zip",
+            "sha256": "10470eaadb61a5f36db7a687da039404fc874a53dfb4a3a0b6b749a5d46f6ee0",
+            "size": 158025,
+            "version": "1.0.0",
+            "min_app_version": "0.3.0",
+            "description": "Live CPU & RAM sparkline monitor (zero dependencies)",
+            "pyd_sha256": "950e0f57cccd9c938f4bd6833535b99e01dc349b71b9ee88f438558a5fafeec8",
+            "bundled": false
+        },
+        "wallpaper": {
+            "tag": "v0.4.0",
+            "filename": "widget_wallpaper.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.4.0/widget_wallpaper.zip",
+            "sha256": "5b323f7bc484c361b1ee071bbe5c38c39a3eebe9231960eecf0a8c648663695d",
+            "size": 141973,
+            "version": "1.2.0",
+            "min_app_version": "0.4.0",
+            "bundled": true,
+            "description": "Custom wallpaper saver + Bing daily switcher",
+            "pyd_sha256": "3116022c3e813c09e10f7bbf3db067b87dc1202b728606d131ad80273c02d540"
+        },
+        "weather": {
+            "tag": "v0.4.0",
+            "filename": "widget_weather.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.4.0/widget_weather.zip",
+            "sha256": "e2176a412d38c2d0c4d2f509656114e91c7408f079ddf1b884e97df8d884e9a4",
+            "size": 165209,
+            "version": "0.4.0",
+            "min_app_version": "0.4.0",
+            "bundled": true,
+            "description": "Open-Meteo temp, humidity & wind (no API key)",
+            "pyd_sha256": "2593cffc26ef4e320a1f93b584fbcd65092a22bd3316616c9bcff6370db8faec"
+        }
+    }
+}

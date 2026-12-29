@@ -1,0 +1,12 @@
+{
+    "tag": "v0.4.0",
+    "filename": "widget_news.zip",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.4.0/widget_news.zip",
+    "sha256": "d2844babf776f485e5db57ca7670472913c9ac098c0f14e42b2041e2e5860dc5",
+    "size": 142301,
+    "version": "0.4.0",
+    "min_app_version": "0.4.0",
+    "bundled": true,
+    "description": "BBC World News RSS reader",
+    "pyd_sha256": "a4e3a1f0f504e8f3c93234cc737343a2a716b5e261c31f2cf004c8776db63030"
+}

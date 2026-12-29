@@ -1,58 +1,38 @@
 {
     "schema_version": 2,
-    "version": "0.3.0",
+    "version": "0.4.0",
     "python_tag": "cp314",
     "app": {
-        "tag": "v0.3.0",
+        "tag": "v0.4.0",
         "filename": "desktop_widgets.dist.zip",
-        "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.3.0/desktop_widgets.dist.zip",
-        "sha256": "c77a9ff1ff695c1006f86095b2f7b9793732efc9b85c4009ce97b7216f2510b4",
-        "size": 31283921
+        "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.4.0/desktop_widgets.dist.zip",
+        "sha256": "9dce33d1f0747d83c1e38f5b66415fccc51e6c10a30e03dc3e4b8c62c3548361",
+        "size": 31533453
     },
     "widgets": {
         "clock": {
-            "tag": "v0.3.0",
+            "tag": "v0.4.0",
             "filename": "widget_clock.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.3.0/widget_clock.zip",
-            "sha256": "9828024dab64a25ba32c780adda92e7f048ed7737d09b537bc51a3b1257ab550",
-            "size": 128199,
-            "version": "0.3.0",
-            "min_app_version": "0.3.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.4.0/widget_clock.zip",
+            "sha256": "cb76045539a048ce333044a04a8907db81ce793b1288ea268fd1283af8093357",
+            "size": 128022,
+            "version": "0.4.0",
+            "min_app_version": "0.4.0",
+            "bundled": true,
             "description": "Digital clock & date (double-click for seconds)",
-            "pyd_sha256": "02628df35073f17da223898c94f997b6d7dae4f82ba4d81c90e4ee3f2e09ee4b"
+            "pyd_sha256": "7073020c9b7fc1a83633f439d09b939a400bee4d12834eaca36082d79e54575a"
         },
         "news": {
-            "tag": "v0.3.0",
+            "tag": "v0.4.0",
             "filename": "widget_news.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.3.0/widget_news.zip",
-            "sha256": "da2bada813239a87c92a9f3c72fdd33304b55e2555837e05f74e1881d85d4fbf",
-            "size": 141253,
-            "version": "0.3.0",
-            "min_app_version": "0.3.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.4.0/widget_news.zip",
+            "sha256": "d2844babf776f485e5db57ca7670472913c9ac098c0f14e42b2041e2e5860dc5",
+            "size": 142301,
+            "version": "0.4.0",
+            "min_app_version": "0.4.0",
+            "bundled": true,
             "description": "BBC World News RSS reader",
-            "pyd_sha256": "7f764ab2271810908f38f230c700f85bac91ca2fb6ef60aa49b6b6808de2a902"
-        },
-        "wallpaper": {
-            "tag": "widget-wallpaper-v1.1.0",
-            "filename": "widget_wallpaper.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/widget-wallpaper-v1.1.0/widget_wallpaper.zip",
-            "sha256": "963418eb365ce69fcf9224d0279ee782a5dfcf851c7273f93ada7ed790c7bac4",
-            "size": 140002,
-            "version": "1.1.0",
-            "min_app_version": "0.3.0",
-            "description": "Peapix Bing daily wallpaper switcher",
-            "pyd_sha256": "86e9bb3a53169a391623c2cd8f7909dd50dcd2ddea86b7a760440068dfb048a8"
-        },
-        "weather": {
-            "tag": "v0.3.0",
-            "filename": "widget_weather.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.3.0/widget_weather.zip",
-            "sha256": "62dc6df7e7a3f82193b92a267b8dcd428f97baaf54de41091749d60bea445d6c",
-            "size": 161622,
-            "version": "0.3.0",
-            "min_app_version": "0.3.0",
-            "description": "Open-Meteo temp, humidity & wind (no API key)",
-            "pyd_sha256": "c3ccc1a6f7585309d35944c940f7a534cc928f3aabd382a72972d68f12010ba5"
+            "pyd_sha256": "a4e3a1f0f504e8f3c93234cc737343a2a716b5e261c31f2cf004c8776db63030"
         },
         "pomodoro": {
             "tag": "widget-pomodoro-v1.0.0",
@@ -62,6 +42,7 @@
             "size": 156284,
             "version": "1.0.0",
             "min_app_version": "0.3.0",
+            "bundled": false,
             "description": "Focus & break Pomodoro timer (25/5 min)",
             "pyd_sha256": "7ac0ac12806e022970e64e031f2918f09edd9d782bc16fe658d77dc8e058ddb1"
         },
@@ -74,14 +55,39 @@
             "version": "1.0.0",
             "min_app_version": "0.3.0",
             "description": "Live CPU & RAM sparkline monitor (zero dependencies)",
-            "pyd_sha256": "950e0f57cccd9c938f4bd6833535b99e01dc349b71b9ee88f438558a5fafeec8"
+            "pyd_sha256": "950e0f57cccd9c938f4bd6833535b99e01dc349b71b9ee88f438558a5fafeec8",
+            "bundled": false
+        },
+        "wallpaper": {
+            "tag": "v0.4.0",
+            "filename": "widget_wallpaper.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.4.0/widget_wallpaper.zip",
+            "sha256": "5b323f7bc484c361b1ee071bbe5c38c39a3eebe9231960eecf0a8c648663695d",
+            "size": 141973,
+            "version": "1.2.0",
+            "min_app_version": "0.4.0",
+            "bundled": true,
+            "description": "Custom wallpaper saver + Bing daily switcher",
+            "pyd_sha256": "3116022c3e813c09e10f7bbf3db067b87dc1202b728606d131ad80273c02d540"
+        },
+        "weather": {
+            "tag": "v0.4.0",
+            "filename": "widget_weather.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.4.0/widget_weather.zip",
+            "sha256": "e2176a412d38c2d0c4d2f509656114e91c7408f079ddf1b884e97df8d884e9a4",
+            "size": 165209,
+            "version": "0.4.0",
+            "min_app_version": "0.4.0",
+            "bundled": true,
+            "description": "Open-Meteo temp, humidity & wind (no API key)",
+            "pyd_sha256": "2593cffc26ef4e320a1f93b584fbcd65092a22bd3316616c9bcff6370db8faec"
         }
     },
     "installer": {
-        "tag": "v0.3.0",
+        "tag": "v0.4.0",
         "filename": "desktop_widgets_installer.exe",
-        "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.3.0/desktop_widgets_installer.exe",
-        "sha256": "09075a75687904eadd45cf016f8344c663a22a003c702fdc9de87b2b273eea23",
-        "size": 21789696
+        "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.4.0/desktop_widgets_installer.exe",
+        "sha256": "4b58ec1c9f2e734723191b3e50fc289208b2f47da26ec3d9d2f5a37a4e741914",
+        "size": 21790720
     }
 }

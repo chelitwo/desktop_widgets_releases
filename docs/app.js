@@ -272,52 +272,78 @@
     return `${Math.max(1, Math.round(bytes / 1024))} KB`;
   }
 
+  async function fetchJsonOrNull(url) {
+    try {
+      const res = await fetch(url, { cache: "no-store" });
+      if (!res.ok) return null;
+      const data = await res.json();
+      return data && typeof data === "object" ? data : null;
+    } catch (_err) {
+      return null;
+    }
+  }
+
   async function hydrateFromManifest() {
     try {
-      const res = await fetch("./release_manifest.json", { cache: "no-store" });
-      if (!res.ok) return;
-      const manifest = await res.json();
-      if (!manifest || typeof manifest !== "object") return;
+      const [appResult, catResult] = await Promise.allSettled([
+        fetchJsonOrNull("./app_manifest.json"),
+        fetchJsonOrNull("./catalog_manifest.json"),
+      ]);
+      let appManifest = appResult.status === "fulfilled" ? appResult.value : null;
+      let catalogManifest = catResult.status === "fulfilled" ? catResult.value : null;
+
+      if (!appManifest || !catalogManifest) {
+        const legacy = await fetchJsonOrNull("./release_manifest.json");
+        if (legacy) {
+          if (!appManifest) appManifest = legacy;
+          if (!catalogManifest) catalogManifest = legacy;
+        }
+      }
+
+      if (!appManifest && !catalogManifest) return;
 
       const verEl = document.getElementById("app-version");
-      if (verEl && manifest.version) verEl.textContent = `v${manifest.version}`;
+      if (verEl && appManifest && appManifest.version) {
+        verEl.textContent = `v${appManifest.version}`;
+      }
 
       const btnInst = document.getElementById("btn-installer");
       const szInst = document.getElementById("sz-installer");
-      if (manifest.installer && manifest.installer.url) {
-        if (btnInst) btnInst.href = manifest.installer.url;
-        if (szInst) szInst.textContent = formatBytes(manifest.installer.size);
+      if (appManifest && appManifest.installer && appManifest.installer.url) {
+        if (btnInst) btnInst.href = appManifest.installer.url;
+        if (szInst) szInst.textContent = formatBytes(appManifest.installer.size);
       }
 
       const btnPort = document.getElementById("btn-portable");
       const szPort = document.getElementById("sz-portable");
-      if (manifest.app && manifest.app.url) {
-        if (btnPort) btnPort.href = manifest.app.url;
-        if (szPort) szPort.textContent = formatBytes(manifest.app.size);
+      if (appManifest && appManifest.app && appManifest.app.url) {
+        if (btnPort) btnPort.href = appManifest.app.url;
+        if (szPort) szPort.textContent = formatBytes(appManifest.app.size);
       }
 
       const tbody = document.getElementById("spec-tbody");
       if (tbody) {
         const rows = [];
-        if (manifest.installer && manifest.installer.url) {
+        if (appManifest && appManifest.installer && appManifest.installer.url) {
           rows.push({
-            file: manifest.installer.filename,
+            file: appManifest.installer.filename,
             desc: "Onefile Windows installer (no admin required)",
-            size: formatBytes(manifest.installer.size),
-            url: manifest.installer.url,
+            size: formatBytes(appManifest.installer.size),
+            url: appManifest.installer.url,
           });
         }
-        if (manifest.app && manifest.app.url) {
+        if (appManifest && appManifest.app && appManifest.app.url) {
           rows.push({
-            file: manifest.app.filename,
-            desc: "Portable standalone bundle + all widgets",
-            size: formatBytes(manifest.app.size),
-            url: manifest.app.url,
+            file: appManifest.app.filename,
+            desc: "Portable standalone bundle + all bundled widgets",
+            size: formatBytes(appManifest.app.size),
+            url: appManifest.app.url,
           });
         }
-        if (manifest.widgets && typeof manifest.widgets === "object") {
-          Object.keys(manifest.widgets).sort().forEach((name) => {
-            const w = manifest.widgets[name];
+        const widgets = catalogManifest && catalogManifest.widgets;
+        if (widgets && typeof widgets === "object") {
+          Object.keys(widgets).sort().forEach((name) => {
+            const w = widgets[name];
             if (!w || !w.url) return;
             rows.push({
               file: w.filename,

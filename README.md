@@ -3,26 +3,30 @@
 A lightweight, transparent glass desktop widget shell for Windows.
 
 - **Website:** https://chelitwo.github.io/desktop_widgets_releases/
-- **Download Installer:** https://github.com/chelitwo/desktop_widgets_releases/releases/latest/download/desktop_widgets_installer.exe
-- **Latest Release:** https://github.com/chelitwo/desktop_widgets_releases/releases/latest
+- **Download Installer (v0.4.0):** https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.4.0/desktop_widgets_installer.exe
+- **Latest App Release:** https://github.com/chelitwo/desktop_widgets_releases/releases/tag/v0.4.0
+- **App Manifest:** https://chelitwo.github.io/desktop_widgets_releases/app_manifest.json
+- **Catalog Manifest:** https://chelitwo.github.io/desktop_widgets_releases/catalog_manifest.json
 
 ## Features
-- **Clear Glass UI** with live-switchable themes (`Clear Glass`, `Dark Glass`, `Light Glass`, `Midnight`).
-- **Centered snap-to-grid edit mode** with drag-to-reorder and drag-to-trash sidepanel.
-- **Online Widget Catalog** — drag new widgets straight from Edit Mode to download, verify, and load on the fly.
+- **Clear Glass UI** with live-switchable themes (`Clear Glass`, `Dark Glass`, `Light Glass`, `Midnight`), custom accent colors, and wallpaper accent matching.
+- **Companion Settings Window** — open straight from the system tray icon (zero extra binary footprint).
+- **Centered snap-to-grid edit mode** with configurable grid size, drag-to-reorder, and drag-to-trash sidepanel.
+- **Online Widget Catalog** — drag new widgets straight from Edit Mode or install them from Settings to download, verify, and load on the fly.
 - **Selective Auto-Update** — tray toggle keeps installed widgets and the main app up to date automatically.
-- **Multi-monitor support** — pin widgets to any display from the system tray.
+- **Multi-monitor support** — pin widgets to any display from Settings or the system tray.
 - **Hot-swappable widgets** — update individual widgets without redownloading the whole app.
 
 ## Widgets
 Bundled by default in the installer:
-- **Clock** — Digital clock & localized date (double-click to toggle seconds).
-- **Weather** — Open-Meteo (free, no API key required) temperature, humidity gauge, and wind compass.
-- **BBC World News** — Scrolling RSS headline reader from the official BBC World News feed.
-- **Bing Wallpaper** — Starts on a **Custom** slide (preserves your existing wallpaper) and cycles through daily Bing wallpapers.
+- **Clock** (`v0.4.0`) — Digital clock & date (double-click for seconds)
+- **News** (`v0.4.0`) — BBC World News RSS reader
+- **Wallpaper** (`v1.2.0`) — Custom wallpaper saver + Bing daily switcher
+- **Weather** (`v0.4.0`) — Open-Meteo temp, humidity & wind (no API key)
 
-Available on demand via **Online Catalog** (or manual download below):
-- **Pomodoro** — Focus & break Pomodoro timer (25/5/15 min) with progress ring and tray notifications.
+Available on demand via **Online Catalog**:
+- **Pomodoro** (`v1.0.0`) — Focus & break Pomodoro timer (25/5 min)
+- **Sysmon** (`v1.0.0`) — Live CPU & RAM sparkline monitor (zero dependencies)
 
 ## Note on Distribution
-This public repository hosts only the static website, `release_manifest.json`, and compiled release binaries.
+This public repository hosts only the static website, split manifests (`app_manifest.json`, `catalog_manifest.json`, `catalog/*.json`), legacy `release_manifest.json`, and compiled release binaries.

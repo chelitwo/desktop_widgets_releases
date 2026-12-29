@@ -272,14 +272,19 @@ code {
 
 /* Simulated desktop viewport */
 .desktop {
-  --w-bg: rgba(255, 255, 255, 0.1);
-  --w-border: rgba(255, 255, 255, 0.22);
-  --w-border-edit: rgba(0, 191, 255, 0.9);
+  --w-bg: rgba(255, 255, 255, 0.055);
+  --w-border: rgba(255, 255, 255, 0.28);
+  --w-border-top: rgba(255, 255, 255, 0.51);
+  --w-border-bottom: rgba(255, 255, 255, 0.14);
+  --w-border-edit: rgba(56, 189, 248, 0.9);
   --w-text: #ffffff;
-  --w-accent: #00bfff;
+  --w-accent: #38bdf8;
+  --w-blur: 0px;
+  --w-sheen: rgba(255, 255, 255, 0.10);
+  --w-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
   --w-edit-backdrop: rgba(0, 0, 0, 0.28);
   --w-grid-line: rgba(255, 255, 255, 0.16);
-  --w-radius: 12px;
+  --w-radius: 14px;
 
   position: relative;
   width: 100%;
@@ -289,33 +294,43 @@ code {
   touch-action: none;
 }
 
+.desktop[data-theme="transparent"] {
+  --w-bg: rgba(0, 0, 0, 0);
+  --w-border: rgba(255, 255, 255, 0);
+  --w-border-top: rgba(255, 255, 255, 0);
+  --w-border-bottom: rgba(255, 255, 255, 0);
+  --w-blur: 0px;
+  --w-sheen: rgba(255, 255, 255, 0);
+  --w-shadow: 0 1px 6px rgba(0, 0, 0, 0.75);
+}
+
 .desktop[data-theme="dark_glass"] {
-  --w-bg: rgba(24, 24, 30, 0.65);
-  --w-border: rgba(255, 255, 255, 0.18);
-  --w-text: #f5f5f7;
-  --w-accent: #00bfff;
+  --w-bg: rgba(12, 16, 26, 0.40);
+  --w-border: rgba(255, 255, 255, 0.23);
+  --w-border-top: rgba(255, 255, 255, 0.43);
+  --w-border-bottom: rgba(255, 255, 255, 0.11);
+  --w-text: #f8fafc;
+  --w-accent: #38bdf8;
+  --w-blur: 20px;
+  --w-sheen: rgba(255, 255, 255, 0.14);
+  --w-shadow: none;
   --w-edit-backdrop: rgba(0, 0, 0, 0.36);
 }
 
 .desktop[data-theme="light_glass"] {
-  --w-bg: rgba(245, 247, 250, 0.74);
-  --w-border: rgba(0, 0, 0, 0.14);
+  --w-bg: rgba(255, 255, 255, 0.52);
+  --w-border: rgba(15, 23, 42, 0.16);
+  --w-border-top: rgba(255, 255, 255, 0.88);
+  --w-border-bottom: rgba(15, 23, 42, 0.18);
   --w-border-edit: rgba(0, 120, 212, 0.9);
-  --w-text: #1c1c1e;
-  --w-accent: #0078d4;
+  --w-text: #18181b;
+  --w-accent: #0284c7;
+  --w-blur: 22px;
+  --w-sheen: rgba(255, 255, 255, 0.22);
+  --w-shadow: none;
+  --w-radius: 16px;
   --w-edit-backdrop: rgba(255, 255, 255, 0.24);
   --w-grid-line: rgba(0, 0, 0, 0.16);
-}
-
-.desktop[data-theme="midnight"] {
-  --w-bg: rgba(10, 14, 26, 0.78);
-  --w-border: rgba(100, 149, 237, 0.3);
-  --w-border-edit: rgba(138, 180, 248, 0.92);
-  --w-text: #e8eaed;
-  --w-accent: #8ab4f8;
-  --w-edit-backdrop: rgba(5, 8, 18, 0.44);
-  --w-grid-line: rgba(138, 180, 248, 0.2);
-  --w-radius: 10px;
 }
 
 .wallpaper {
@@ -339,16 +354,19 @@ code {
 .dw-widget {
   position: absolute;
   z-index: 3;
-  background: var(--w-bg);
+  background: linear-gradient(180deg, var(--w-sheen) 0%, rgba(255, 255, 255, 0) 48%), var(--w-bg);
   border: 1px solid var(--w-border);
+  border-top-color: var(--w-border-top);
+  border-bottom-color: var(--w-border-bottom);
   border-radius: var(--w-radius);
   color: var(--w-text);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  text-shadow: var(--w-shadow);
+  backdrop-filter: blur(var(--w-blur));
+  -webkit-backdrop-filter: blur(var(--w-blur));
   padding: 12px;
   display: flex;
   flex-direction: column;
-  transition: background-color 0.2s ease, border-color 0.15s ease, color 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.15s ease, color 0.2s ease, backdrop-filter 0.2s ease;
 }
 
 .desktop.editing .dw-widget {
