@@ -39,16 +39,16 @@
             "pyd_sha256": "b81a0b243b59c50938e988b5df828b6eb9c959c23c5a0a14c2b70ac1e37f068f"
         },
         "pomodoro": {
-            "tag": "v0.6.0",
+            "tag": "widget-pomodoro-v1.1.1",
             "filename": "widget_pomodoro.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.6.0/widget_pomodoro.zip",
-            "sha256": "62bf1cb737eb513dee4d0d7e1b49c227344b35dafef1721644ec600cfcaf9650",
-            "size": 157161,
-            "version": "1.1.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/widget-pomodoro-v1.1.1/widget_pomodoro.zip",
+            "sha256": "e299149fa07223a1e58176cfaf32a30af49be32309ea8203602e358fd419fd2c",
+            "size": 157162,
+            "version": "1.1.1",
             "min_app_version": "0.4.0",
             "bundled": false,
             "description": "Focus & break Pomodoro timer (25/5 min)",
-            "pyd_sha256": "0ddb5f0dfed1f8445c1f11d784bdf9edab8eb4ac08c1e7b698c31511ba8973cd"
+            "pyd_sha256": "d5e974dd88b058854e708fd17eff21068d9c8d843df995e8dc9186777ad99717"
         },
         "sunmoon": {
             "tag": "widget-sunmoon-v1.0.0",
