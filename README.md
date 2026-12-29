@@ -27,6 +27,7 @@ Available on demand via **Online Catalog**:
 - **Pomodoro** (`v1.1.1`) — Focus & break Pomodoro timer (25/5 min)
 - **Sunmoon** (`v1.0.0`) — Daylight arc, sunrise/sunset, golden hour & live moon phase
 - **Sysmon** (`v1.2.0`) — Live CPU, RAM, disk & uptime monitor (zero dependencies)
+- **Todo** (`v1.0.0`) — Lightweight glass checklist with persistent tasks & quick-add
 - **Wallpaper** (`v1.3.1`) — Quick desktop remote for the built-in Wallpaper Manager
 - **Weather** (`v0.4.1`) — Open-Meteo temp, humidity & wind (no API key)
 

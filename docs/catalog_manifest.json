@@ -74,6 +74,18 @@
             "description": "Live CPU, RAM, disk & uptime monitor (zero dependencies)",
             "pyd_sha256": "fbde5087ec43e79a37c7cb68fc3760b9f99dffa218fdf7d3926bdec3541f9ddf"
         },
+        "todo": {
+            "tag": "widget-todo-v1.0.0",
+            "filename": "widget_todo.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/widget-todo-v1.0.0/widget_todo.zip",
+            "sha256": "444dce6147ea866af5fb0fb15f5c98bca1b649a70aaa4ce4fa090292343fdc47",
+            "size": 164466,
+            "version": "1.0.0",
+            "min_app_version": "0.6.0",
+            "bundled": false,
+            "description": "Lightweight glass checklist with persistent tasks & quick-add",
+            "pyd_sha256": "90cea82afa9c1d91fbc9ef173b81c8083c4ade1cd534105790a16de8c09e6c84"
+        },
         "wallpaper": {
             "tag": "widget-wallpaper-v1.3.1",
             "filename": "widget_wallpaper.zip",
