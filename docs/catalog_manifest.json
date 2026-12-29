@@ -63,16 +63,16 @@
             "pyd_sha256": "0b14ac8c6d301aa8c624f1ce48d83f22add5a97ed7b4feaf9f65d12b8867ace9"
         },
         "sysmon": {
-            "tag": "v0.6.0",
+            "tag": "widget-sysmon-v1.2.0",
             "filename": "widget_sysmon.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.6.0/widget_sysmon.zip",
-            "sha256": "64c0517b736b0750a730240fb4c86fec34765a5c873bde752b68e22d7a058793",
-            "size": 159054,
-            "version": "1.1.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/widget-sysmon-v1.2.0/widget_sysmon.zip",
+            "sha256": "e5834d393ed33eeb3c2aa79c088dfbcde873b4e6bdd64ffc17e7670c98f8a2dd",
+            "size": 178802,
+            "version": "1.2.0",
             "min_app_version": "0.4.0",
             "bundled": false,
-            "description": "Live CPU & RAM sparkline monitor (zero dependencies)",
-            "pyd_sha256": "795573c738f2c216fd9de62b36693da1eb9edef7e9c22ea19c13657dbd538477"
+            "description": "Live CPU, RAM, disk & uptime monitor (zero dependencies)",
+            "pyd_sha256": "fbde5087ec43e79a37c7cb68fc3760b9f99dffa218fdf7d3926bdec3541f9ddf"
         },
         "wallpaper": {
             "tag": "v0.6.0",
