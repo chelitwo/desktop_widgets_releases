@@ -1,0 +1,12 @@
+{
+    "tag": "widget-notes-v1.0.0",
+    "filename": "widget_notes.zip",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/widget-notes-v1.0.0/widget_notes.zip",
+    "sha256": "494fcc477ecf0b4231f71e99e8836f6d84ec6fde296001845f1f3c294c64ff5f",
+    "size": 150030,
+    "version": "1.0.0",
+    "min_app_version": "0.6.0",
+    "bundled": false,
+    "description": "Lightweight glass sticky note with auto-save & popup editor",
+    "pyd_sha256": "8da4075ab105404e355bd9c7a846115fe1209f5a155bc26f91c4c80562fbb224"
+}

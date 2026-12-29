@@ -25,6 +25,7 @@ Available on demand via **Online Catalog**:
 - **Calendar** (`v1.0.1`) — Minimal glass monthly calendar with today highlight & month navigation
 - **Media** (`v1.1.1`) — Windows Now Playing & media controls (zero dependencies)
 - **News** (`v0.4.1`) — BBC World News RSS reader
+- **Notes** (`v1.0.0`) — Lightweight glass sticky note with auto-save & popup editor
 - **Pomodoro** (`v1.1.1`) — Focus & break Pomodoro timer (25/5 min)
 - **Sunmoon** (`v1.0.0`) — Daylight arc, sunrise/sunset, golden hour & live moon phase
 - **Sysmon** (`v1.2.0`) — Live CPU, RAM, disk & uptime monitor (zero dependencies)
