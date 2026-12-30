@@ -54,11 +54,11 @@
             "pyd_sha256": "83f47efbe7cab688823ed56378f9ca43b80c4a3b5350a5227766e87859cdd530"
         },
         "clock": {
-            "tag": "v0.8.5",
+            "tag": "v0.9.0",
             "filename": "widget_clock.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.5/widget_clock.zip",
-            "sha256": "624dea6467a0ec9c1988d5395fac4da47ff13016df67c27975ca4ac905f7c06d",
-            "size": 138675,
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.0/widget_clock.zip",
+            "sha256": "8a0a94fa6243e7bdd0dbbec6584553af30d93de542f8299584b4fda1bd1e7fa9",
+            "size": 138674,
             "version": "0.4.4",
             "min_app_version": "0.4.0",
             "bundled": true,
@@ -68,7 +68,7 @@
                 120
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/clock.png",
-            "pyd_sha256": "fd32f90c4e1d28c7bb234a1be6cd62aa26023aa73518ff2d706754f66d889ef2"
+            "pyd_sha256": "5c052c87a5264bb950308e2fae17e133c6f710e663f2127f661c9f62dfa9b7f7"
         },
         "counter": {
             "tag": "v0.8.4",
@@ -103,6 +103,26 @@
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/media.png",
             "pyd_sha256": "c03bc7319124d86524219f2cd5e848295acdfffd955fff94c3cf2327d84921a2"
+        },
+        "model3d": {
+            "tag": "v0.9.0",
+            "filename": "widget_model3d.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.0/widget_model3d.zip",
+            "sha256": "7258940abbdd69e02f261e53778507e3e4eee0af9ab88c9584d8428ea9bd75cb",
+            "size": 163254,
+            "version": "1.0.0",
+            "min_app_version": "0.9.0",
+            "bundled": false,
+            "description": "Interactive 3D glass model viewer (built-in shapes & custom .stl files)",
+            "default_size": [
+                220,
+                220
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/model3d.png",
+            "requires_plugins": [
+                "gl3d"
+            ],
+            "pyd_sha256": "e178e4758d222559b5318aec0b85cf622bb36bab04b94e743f7251b97bf7f16f"
         },
         "netmon": {
             "tag": "v0.7.2",
@@ -173,12 +193,12 @@
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/pomodoro.png"
         },
         "sunmoon": {
-            "tag": "v0.8.0",
+            "tag": "v0.9.0",
             "filename": "widget_sunmoon.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.0/widget_sunmoon.zip",
-            "sha256": "03aeb111149b8ddb1b9629f5c8be33e605d019fc0217643794e835f6f5a6b751",
-            "size": 207792,
-            "version": "1.0.4",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.0/widget_sunmoon.zip",
+            "sha256": "a906973ead2e1b7f37cf501149d95e95d84598a751fd265aab95984ca2e21699",
+            "size": 207791,
+            "version": "1.0.5",
             "min_app_version": "0.6.0",
             "bundled": false,
             "description": "Daylight arc, sunrise/sunset, golden hour & live moon phase",
@@ -187,7 +207,10 @@
                 160
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/sunmoon.png",
-            "pyd_sha256": "5c5e431fb78452129de042853cb92bf30c24fa4308021653947a4714c6077432"
+            "requires_plugins": [
+                "location"
+            ],
+            "pyd_sha256": "073d6c134c6bc4e681291fc27bf6e051bc8b8b7aee27358c5eba4376ce1d3567"
         },
         "sysmon": {
             "tag": "v0.7.2",
@@ -275,12 +298,12 @@
             "pyd_sha256": "0c286ec561b9cd7cd70696c62ba8c179479d0ae8f4f6565f8f2e0d158724e3b0"
         },
         "weather": {
-            "tag": "v0.8.0",
+            "tag": "v0.9.0",
             "filename": "widget_weather.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.0/widget_weather.zip",
-            "sha256": "efecd8b40fa6184832abc967558695d3c5ae3a70c0b92775666188cb281e321d",
-            "size": 192461,
-            "version": "0.5.3",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.0/widget_weather.zip",
+            "sha256": "bf6fb551c75731e0d7b839fa73558d6b0358a8e613cfb20541a6386cb72453ab",
+            "size": 192462,
+            "version": "0.5.4",
             "min_app_version": "0.4.0",
             "bundled": false,
             "description": "Editorial glass weather with vector icons, feels-like, humidity & wind",
@@ -289,7 +312,34 @@
                 200
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/weather.png",
-            "pyd_sha256": "0af68c0e3350d3796064ed73e58238f33ae62e79ac169621ef388e719f3751b3"
+            "requires_plugins": [
+                "location"
+            ],
+            "pyd_sha256": "f53631bc6924ed21a8bb2f564095c786323c2e5a93b76980057f4db802e69cee"
+        }
+    },
+    "plugins": {
+        "gl3d": {
+            "tag": "v0.9.0",
+            "filename": "plugin_gl3d.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.0/plugin_gl3d.zip",
+            "sha256": "b7186236b6c49a131eceaf4062a3ea0ee1798d681dc39ed75252274f96825fda",
+            "size": 2879121,
+            "version": "1.0.0",
+            "min_app_version": "0.9.0",
+            "description": "OpenGL 3.3 Core translucent 3D glass mesh engine & STL loader",
+            "pyd_sha256": "60dfce56ef1997c7d49be02ea86f01055ac24413ee1eeea039973e4bfd2542c4"
+        },
+        "location": {
+            "tag": "v0.9.0",
+            "filename": "plugin_location.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.0/plugin_location.zip",
+            "sha256": "719ebff4be9125adf904b924eadf5c4f83340d97dd05f43c4b0196f0ce367b9a",
+            "size": 594279,
+            "version": "1.0.0",
+            "min_app_version": "0.9.0",
+            "description": "Windows & IP geolocation service (QtPositioning)",
+            "pyd_sha256": "55f5593ae3778e6fe99ca4bf62d0ffab8d8f9c2b43b08b104cd666015b0afbe7"
         }
     }
 }

@@ -1,0 +1,11 @@
+{
+    "tag": "v0.9.0",
+    "filename": "plugin_gl3d.zip",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.0/plugin_gl3d.zip",
+    "sha256": "b7186236b6c49a131eceaf4062a3ea0ee1798d681dc39ed75252274f96825fda",
+    "size": 2879121,
+    "version": "1.0.0",
+    "min_app_version": "0.9.0",
+    "description": "OpenGL 3.3 Core translucent 3D glass mesh engine & STL loader",
+    "pyd_sha256": "60dfce56ef1997c7d49be02ea86f01055ac24413ee1eeea039973e4bfd2542c4"
+}
