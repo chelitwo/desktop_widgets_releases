@@ -54,11 +54,11 @@
             "pyd_sha256": "83f47efbe7cab688823ed56378f9ca43b80c4a3b5350a5227766e87859cdd530"
         },
         "clock": {
-            "tag": "v0.9.0",
+            "tag": "v0.9.1",
             "filename": "widget_clock.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.0/widget_clock.zip",
-            "sha256": "8a0a94fa6243e7bdd0dbbec6584553af30d93de542f8299584b4fda1bd1e7fa9",
-            "size": 138674,
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.1/widget_clock.zip",
+            "sha256": "5bb0d8f74d931cd84432e7f3f5eb7ea2724c4d23a001108c4690bd97ada3e4b5",
+            "size": 138700,
             "version": "0.4.4",
             "min_app_version": "0.4.0",
             "bundled": true,
@@ -68,7 +68,7 @@
                 120
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/clock.png",
-            "pyd_sha256": "5c052c87a5264bb950308e2fae17e133c6f710e663f2127f661c9f62dfa9b7f7"
+            "pyd_sha256": "804d31d07b5b4a5f6635be67cdd0692119be14c8aeb1f2129bd4f9a3cca793cd"
         },
         "counter": {
             "tag": "v0.8.4",
