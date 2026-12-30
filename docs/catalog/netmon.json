@@ -1,12 +1,17 @@
 {
-    "tag": "v0.7.0",
+    "tag": "v0.7.2",
     "filename": "widget_netmon.zip",
-    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_netmon.zip",
-    "sha256": "6a457043f2cd50fc5030a31086c1206e62563ab906d45aae515122672b721867",
-    "size": 182987,
-    "version": "1.0.1",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/widget_netmon.zip",
+    "sha256": "c0c22e984224c57f7fe64850acb7aac571692d5ae77fce9aac64fa330964d454",
+    "size": 184430,
+    "version": "1.0.2",
     "min_app_version": "0.6.0",
     "bundled": false,
     "description": "Pure-Win32 live download & upload sparklines with session totals",
-    "pyd_sha256": "a2a29212c3108e61b639fc1030474d1d6bb465b9d55ed87e2eb69e9f54ceb64d"
+    "default_size": [
+        240,
+        200
+    ],
+    "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/netmon.png",
+    "pyd_sha256": "e5b12720afc2d4fbce17255c4e2fcdf539a49e92d5ad141bb7f479d61083cdd3"
 }

@@ -1,12 +1,17 @@
 {
-    "tag": "v0.7.0",
+    "tag": "v0.7.2",
     "filename": "widget_wallpaper.zip",
-    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_wallpaper.zip",
-    "sha256": "f50c072264d92c3e903d351044261d3b3ab285c4f6f4161e6911e87bac6584d5",
-    "size": 136516,
-    "version": "1.3.3",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/widget_wallpaper.zip",
+    "sha256": "b408b5d3048065cbd0c7da6762eeaa9a31dcbbe7885bde791936a13f61508444",
+    "size": 137422,
+    "version": "1.3.4",
     "min_app_version": "0.5.0",
     "bundled": false,
     "description": "Quick desktop remote for the built-in Wallpaper Manager",
-    "pyd_sha256": "72117e85ad056eec25ce920002f88d32e4870395af4b13467736ac9eb85cb514"
+    "default_size": [
+        240,
+        120
+    ],
+    "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/wallpaper.png",
+    "pyd_sha256": "0c286ec561b9cd7cd70696c62ba8c179479d0ae8f4f6565f8f2e0d158724e3b0"
 }

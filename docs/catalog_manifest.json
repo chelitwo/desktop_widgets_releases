@@ -15,12 +15,12 @@
             "pyd_sha256": "e10043a3f1057fd4f8830c499ba2284687ede6d6b6a115606342df46ab5f5400"
         },
         "clock": {
-            "tag": "v0.7.1",
+            "tag": "v0.7.2",
             "filename": "widget_clock.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.1/widget_clock.zip",
-            "sha256": "c9c7fbf7386623699a5ab2e37f74548d08d7cc1d33a199f33018d17846f40066",
-            "size": 132038,
-            "version": "0.4.2",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/widget_clock.zip",
+            "sha256": "8dfa05ef6bd727bb9eeb5d8eaf32b7cfea4a1c81100ddeb0dd7ebf68f91dcea2",
+            "size": 133510,
+            "version": "0.4.3",
             "min_app_version": "0.4.0",
             "bundled": true,
             "description": "Digital clock & date (double-click for seconds)",
@@ -29,7 +29,7 @@
                 120
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/clock.png",
-            "pyd_sha256": "93ce7c71e9295f79dbe7f6968f4578fcdad456efd16d7c49645023ac19291af4"
+            "pyd_sha256": "cdae4d19eafc7f1d474c304fae9e35152b3ef84f59c04279b87415150ec6b94a"
         },
         "counter": {
             "tag": "v0.7.0",
@@ -44,40 +44,55 @@
             "pyd_sha256": "a70e6422a826ee7899eafdc3fafce61603209389f8035159db187f2049bf6687"
         },
         "media": {
-            "tag": "v0.7.0",
+            "tag": "v0.7.2",
             "filename": "widget_media.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_media.zip",
-            "sha256": "a7c7029365e98c797fa5eebaf0c180488c9249ae00105620cad505795ffb7624",
-            "size": 246014,
-            "version": "1.1.3",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/widget_media.zip",
+            "sha256": "99e090e0385e93439ffe8b20987cf093e4400c406c8c5e9b1b25574860857297",
+            "size": 247504,
+            "version": "1.1.4",
             "min_app_version": "0.4.0",
             "bundled": false,
             "description": "Windows Now Playing & media controls (zero dependencies)",
-            "pyd_sha256": "b0b7d7b29755832a4d7ac1f83b0ba4bda5449ea731894d1b97def7c6b78ef731"
+            "default_size": [
+                280,
+                140
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/media.png",
+            "pyd_sha256": "7570d50373318df4cc8fe01dd6bf6aa8a7f04522a77b1954d1f10d78c3f60dd2"
         },
         "netmon": {
-            "tag": "v0.7.0",
+            "tag": "v0.7.2",
             "filename": "widget_netmon.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_netmon.zip",
-            "sha256": "6a457043f2cd50fc5030a31086c1206e62563ab906d45aae515122672b721867",
-            "size": 182987,
-            "version": "1.0.1",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/widget_netmon.zip",
+            "sha256": "c0c22e984224c57f7fe64850acb7aac571692d5ae77fce9aac64fa330964d454",
+            "size": 184430,
+            "version": "1.0.2",
             "min_app_version": "0.6.0",
             "bundled": false,
             "description": "Pure-Win32 live download & upload sparklines with session totals",
-            "pyd_sha256": "a2a29212c3108e61b639fc1030474d1d6bb465b9d55ed87e2eb69e9f54ceb64d"
+            "default_size": [
+                240,
+                200
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/netmon.png",
+            "pyd_sha256": "e5b12720afc2d4fbce17255c4e2fcdf539a49e92d5ad141bb7f479d61083cdd3"
         },
         "news": {
-            "tag": "v0.7.0",
+            "tag": "v0.7.2",
             "filename": "widget_news.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_news.zip",
-            "sha256": "9827d38ad528b865b002b777ae5859c4427967535e64a0cc5e21a09e3d7db6ec",
-            "size": 148382,
-            "version": "0.4.3",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/widget_news.zip",
+            "sha256": "d7852d15f8095400d495ba7d1f961d36e4438e7e41b89eaa0cbb7c505a8adb61",
+            "size": 149436,
+            "version": "0.4.4",
             "min_app_version": "0.4.0",
             "bundled": false,
             "description": "BBC World News RSS reader",
-            "pyd_sha256": "f4348c44a20bcb2ca2f4b4cdfc8ea1dc1e28efd107e56dd30ccb6ef190184ddd"
+            "default_size": [
+                400,
+                220
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/news.png",
+            "pyd_sha256": "b2add6fe7118008c2ffe2fcf30d22cbf2bde99e08d5bc9133f4a6989e5e63c3c"
         },
         "notes": {
             "tag": "v0.7.0",
@@ -104,28 +119,38 @@
             "pyd_sha256": "611afc66e07e15b9e6feb812eeaee157fa226bae27889a69203a5904db2c11fb"
         },
         "sunmoon": {
-            "tag": "v0.7.0",
+            "tag": "v0.7.2",
             "filename": "widget_sunmoon.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_sunmoon.zip",
-            "sha256": "63d7f9443ac293be8bdbef8b8a0c4815d5c235caf4647ffbe78172b25a57c770",
-            "size": 206647,
-            "version": "1.0.2",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/widget_sunmoon.zip",
+            "sha256": "ebe1461cb1222adf06603d16e0e27124ac54b63328e1e95581cf642a7e436c62",
+            "size": 207795,
+            "version": "1.0.3",
             "min_app_version": "0.6.0",
             "bundled": false,
             "description": "Daylight arc, sunrise/sunset, golden hour & live moon phase",
-            "pyd_sha256": "9e522e0a9c69a5853c216aada7335ec89ce25f31a5a04b1bf1ef031d3b97e925"
+            "default_size": [
+                280,
+                160
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/sunmoon.png",
+            "pyd_sha256": "61f1cf0e3b7b714c77c0182d97d1794220d55bb2a1f06fe21e6acdd9621d65c5"
         },
         "sysmon": {
-            "tag": "v0.7.0",
+            "tag": "v0.7.2",
             "filename": "widget_sysmon.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_sysmon.zip",
-            "sha256": "f1c4cf9db66e29867c88b9cef8bd9965a11bce9ad45ff48e729e1b58260d3eca",
-            "size": 200694,
-            "version": "1.2.2",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/widget_sysmon.zip",
+            "sha256": "4414b3b5e79b1042b3e99f502b5db48d9da7dcfed98348190f4a4847111e58f6",
+            "size": 202288,
+            "version": "1.2.3",
             "min_app_version": "0.4.0",
             "bundled": false,
             "description": "Live CPU, RAM, disk & uptime monitor (zero dependencies)",
-            "pyd_sha256": "b7d9d807818e3f64f940644be2f42e95af0ec8893e5403c588b661c2e4badf42"
+            "default_size": [
+                240,
+                240
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/sysmon.png",
+            "pyd_sha256": "f0907fa79b82de677c6863540885db0b3d6d1a0426ec3485c16bc94324a4a36a"
         },
         "todo": {
             "tag": "v0.7.0",
@@ -140,24 +165,29 @@
             "pyd_sha256": "de023ea7240f17d605fc5dd3097245cc23adee35b76d7d57807545fb29b47e1a"
         },
         "wallpaper": {
-            "tag": "v0.7.0",
+            "tag": "v0.7.2",
             "filename": "widget_wallpaper.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_wallpaper.zip",
-            "sha256": "f50c072264d92c3e903d351044261d3b3ab285c4f6f4161e6911e87bac6584d5",
-            "size": 136516,
-            "version": "1.3.3",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/widget_wallpaper.zip",
+            "sha256": "b408b5d3048065cbd0c7da6762eeaa9a31dcbbe7885bde791936a13f61508444",
+            "size": 137422,
+            "version": "1.3.4",
             "min_app_version": "0.5.0",
             "bundled": false,
             "description": "Quick desktop remote for the built-in Wallpaper Manager",
-            "pyd_sha256": "72117e85ad056eec25ce920002f88d32e4870395af4b13467736ac9eb85cb514"
+            "default_size": [
+                240,
+                120
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/wallpaper.png",
+            "pyd_sha256": "0c286ec561b9cd7cd70696c62ba8c179479d0ae8f4f6565f8f2e0d158724e3b0"
         },
         "weather": {
-            "tag": "v0.7.1",
+            "tag": "v0.7.2",
             "filename": "widget_weather.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.1/widget_weather.zip",
-            "sha256": "2b2cff36199b79592895aa26fc9fcd12d6f7e88b63d4b4a87d4a6cf599e74d35",
-            "size": 192384,
-            "version": "0.5.1",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/widget_weather.zip",
+            "sha256": "c3243fcf129ffcde6ccb22b317129c6a6ff6e4bc06b34fac65a7e2eb204059da",
+            "size": 192460,
+            "version": "0.5.2",
             "min_app_version": "0.4.0",
             "bundled": false,
             "description": "Editorial glass weather with vector icons, feels-like, humidity & wind",
@@ -166,7 +196,7 @@
                 200
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/weather.png",
-            "pyd_sha256": "5e65530b1e4d3f5898b67bfa1141142abc7d1e9fceb3804db1e2dfa6746d78f4"
+            "pyd_sha256": "5dd83463efadab696229110c795653f0193d020b59f7eb4f828c42b68554ea54"
         }
     }
 }

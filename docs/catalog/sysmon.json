@@ -1,12 +1,17 @@
 {
-    "tag": "v0.7.0",
+    "tag": "v0.7.2",
     "filename": "widget_sysmon.zip",
-    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_sysmon.zip",
-    "sha256": "f1c4cf9db66e29867c88b9cef8bd9965a11bce9ad45ff48e729e1b58260d3eca",
-    "size": 200694,
-    "version": "1.2.2",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/widget_sysmon.zip",
+    "sha256": "4414b3b5e79b1042b3e99f502b5db48d9da7dcfed98348190f4a4847111e58f6",
+    "size": 202288,
+    "version": "1.2.3",
     "min_app_version": "0.4.0",
     "bundled": false,
     "description": "Live CPU, RAM, disk & uptime monitor (zero dependencies)",
-    "pyd_sha256": "b7d9d807818e3f64f940644be2f42e95af0ec8893e5403c588b661c2e4badf42"
+    "default_size": [
+        240,
+        240
+    ],
+    "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/sysmon.png",
+    "pyd_sha256": "f0907fa79b82de677c6863540885db0b3d6d1a0426ec3485c16bc94324a4a36a"
 }

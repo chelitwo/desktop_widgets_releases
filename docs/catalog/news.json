@@ -1,12 +1,17 @@
 {
-    "tag": "v0.7.0",
+    "tag": "v0.7.2",
     "filename": "widget_news.zip",
-    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_news.zip",
-    "sha256": "9827d38ad528b865b002b777ae5859c4427967535e64a0cc5e21a09e3d7db6ec",
-    "size": 148382,
-    "version": "0.4.3",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/widget_news.zip",
+    "sha256": "d7852d15f8095400d495ba7d1f961d36e4438e7e41b89eaa0cbb7c505a8adb61",
+    "size": 149436,
+    "version": "0.4.4",
     "min_app_version": "0.4.0",
     "bundled": false,
     "description": "BBC World News RSS reader",
-    "pyd_sha256": "f4348c44a20bcb2ca2f4b4cdfc8ea1dc1e28efd107e56dd30ccb6ef190184ddd"
+    "default_size": [
+        400,
+        220
+    ],
+    "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/news.png",
+    "pyd_sha256": "b2add6fe7118008c2ffe2fcf30d22cbf2bde99e08d5bc9133f4a6989e5e63c3c"
 }
