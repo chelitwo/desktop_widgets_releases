@@ -1,10 +1,10 @@
 {
-    "tag": "v0.7.2",
+    "tag": "v0.8.0",
     "filename": "widget_sunmoon.zip",
-    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/widget_sunmoon.zip",
-    "sha256": "ebe1461cb1222adf06603d16e0e27124ac54b63328e1e95581cf642a7e436c62",
-    "size": 207795,
-    "version": "1.0.3",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.0/widget_sunmoon.zip",
+    "sha256": "03aeb111149b8ddb1b9629f5c8be33e605d019fc0217643794e835f6f5a6b751",
+    "size": 207792,
+    "version": "1.0.4",
     "min_app_version": "0.6.0",
     "bundled": false,
     "description": "Daylight arc, sunrise/sunset, golden hour & live moon phase",
@@ -13,5 +13,5 @@
         160
     ],
     "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/sunmoon.png",
-    "pyd_sha256": "61f1cf0e3b7b714c77c0182d97d1794220d55bb2a1f06fe21e6acdd9621d65c5"
+    "pyd_sha256": "5c5e431fb78452129de042853cb92bf30c24fa4308021653947a4714c6077432"
 }
