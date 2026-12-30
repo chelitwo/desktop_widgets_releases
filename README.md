@@ -3,8 +3,8 @@
 A lightweight, transparent glass desktop widget shell for Windows.
 
 - **Website:** https://chelitwo.github.io/desktop_widgets_releases/
-- **Download Installer (v0.6.2):** https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.6.2/desktop_widgets_installer.exe
-- **Latest App Release:** https://github.com/chelitwo/desktop_widgets_releases/releases/tag/v0.6.2
+- **Download Installer (v0.7.0):** https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/desktop_widgets_installer.exe
+- **Latest App Release:** https://github.com/chelitwo/desktop_widgets_releases/releases/tag/v0.7.0
 - **App Manifest:** https://chelitwo.github.io/desktop_widgets_releases/app_manifest.json
 - **Catalog Manifest:** https://chelitwo.github.io/desktop_widgets_releases/catalog_manifest.json
 
@@ -19,21 +19,21 @@ A lightweight, transparent glass desktop widget shell for Windows.
 
 ## Widgets
 Bundled by default in the installer:
-- **Clock** (`v0.4.1`) — Digital clock & date (double-click for seconds)
+- **Clock** (`v0.4.2`) — Digital clock & date (double-click for seconds)
 
 Available on demand via **Online Catalog**:
-- **Calendar** (`v1.0.2`) — Minimal glass monthly calendar with today highlight & month navigation
-- **Counter** (`v1.0.0`) — Minimal glass tally counter with persistent count & custom title
-- **Media** (`v1.1.2`) — Windows Now Playing & media controls (zero dependencies)
-- **Netmon** (`v1.0.0`) — Pure-Win32 live download & upload sparklines with session totals
-- **News** (`v0.4.2`) — BBC World News RSS reader
-- **Notes** (`v1.0.1`) — Lightweight glass sticky note with auto-save & popup editor
-- **Pomodoro** (`v1.1.2`) — Focus & break Pomodoro timer (25/5 min)
-- **Sunmoon** (`v1.0.1`) — Daylight arc, sunrise/sunset, golden hour & live moon phase
-- **Sysmon** (`v1.2.1`) — Live CPU, RAM, disk & uptime monitor (zero dependencies)
-- **Todo** (`v1.0.1`) — Lightweight glass checklist with persistent tasks & quick-add
-- **Wallpaper** (`v1.3.2`) — Quick desktop remote for the built-in Wallpaper Manager
-- **Weather** (`v0.4.2`) — Open-Meteo temp, humidity & wind (no API key)
+- **Calendar** (`v1.0.3`) — Minimal glass monthly calendar with today highlight & month navigation
+- **Counter** (`v1.0.1`) — Minimal glass tally counter with persistent count & custom title
+- **Media** (`v1.1.3`) — Windows Now Playing & media controls (zero dependencies)
+- **Netmon** (`v1.0.1`) — Pure-Win32 live download & upload sparklines with session totals
+- **News** (`v0.4.3`) — BBC World News RSS reader
+- **Notes** (`v1.0.2`) — Lightweight glass sticky note with auto-save & popup editor
+- **Pomodoro** (`v1.1.3`) — Focus & break Pomodoro timer (25/5 min)
+- **Sunmoon** (`v1.0.2`) — Daylight arc, sunrise/sunset, golden hour & live moon phase
+- **Sysmon** (`v1.2.2`) — Live CPU, RAM, disk & uptime monitor (zero dependencies)
+- **Todo** (`v1.0.2`) — Lightweight glass checklist with persistent tasks & quick-add
+- **Wallpaper** (`v1.3.3`) — Quick desktop remote for the built-in Wallpaper Manager
+- **Weather** (`v0.5.0`) — Editorial glass weather with vector icons, feels-like, humidity & wind
 
 ## Note on Distribution
 This public repository hosts only the static website, split manifests (`app_manifest.json`, `catalog_manifest.json`, `catalog/*.json`), and compiled release binaries.

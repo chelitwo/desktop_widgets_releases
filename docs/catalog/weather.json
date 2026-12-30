@@ -1,12 +1,12 @@
 {
-    "tag": "v0.6.2",
+    "tag": "v0.7.0",
     "filename": "widget_weather.zip",
-    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.6.2/widget_weather.zip",
-    "sha256": "2ea9a61d0e359815548724f554c95e470ea86f3a91280f014a734dc9936b432a",
-    "size": 183512,
-    "version": "0.4.2",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_weather.zip",
+    "sha256": "3cf62218f5fd4940c51eba8c83c058c715ca1b0d14a57eae66af3ceae98436e3",
+    "size": 191563,
+    "version": "0.5.0",
     "min_app_version": "0.4.0",
     "bundled": false,
-    "description": "Open-Meteo temp, humidity & wind (no API key)",
-    "pyd_sha256": "47a7e2f8783896f41e8bbbb7ea494faec3959796e6e999d729f50e412f43a922"
+    "description": "Editorial glass weather with vector icons, feels-like, humidity & wind",
+    "pyd_sha256": "1eeecc6952fae5087c8a38232383a340daf2bca25051c561ef4497d6c8178180"
 }

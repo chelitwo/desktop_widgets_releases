@@ -1,12 +1,12 @@
 {
-    "tag": "v0.6.2",
+    "tag": "v0.7.0",
     "filename": "widget_pomodoro.zip",
-    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.6.2/widget_pomodoro.zip",
-    "sha256": "3c3bc50d586e71715c5bf064272ae0f2fcc75f3de206ca2167c320cee9399cc2",
-    "size": 164843,
-    "version": "1.1.2",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_pomodoro.zip",
+    "sha256": "bad35aa353bc2c7bce36203191ba2e411c1e07e45303c106d831cfa7f4e6012c",
+    "size": 164868,
+    "version": "1.1.3",
     "min_app_version": "0.4.0",
     "bundled": false,
     "description": "Focus & break Pomodoro timer (25/5 min)",
-    "pyd_sha256": "827ea8456a953d1acb7a27069e2c12c8c90437e74d98e18eaa2abd569aef9952"
+    "pyd_sha256": "611afc66e07e15b9e6feb812eeaee157fa226bae27889a69203a5904db2c11fb"
 }

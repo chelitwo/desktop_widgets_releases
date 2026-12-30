@@ -1,12 +1,12 @@
 {
-    "tag": "widget-counter-v1.0.0",
+    "tag": "v0.7.0",
     "filename": "widget_counter.zip",
-    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/widget-counter-v1.0.0/widget_counter.zip",
-    "sha256": "ac13f2d68c1990909e81363272e7db0eb89ee1e31be5023bfe2a2d76f9ce3014",
-    "size": 164175,
-    "version": "1.0.0",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_counter.zip",
+    "sha256": "43cece9017abaf7244a38e38faf38dd689eaaef908c88897880bf08b4c0bc766",
+    "size": 164309,
+    "version": "1.0.1",
     "min_app_version": "0.6.0",
     "bundled": false,
     "description": "Minimal glass tally counter with persistent count & custom title",
-    "pyd_sha256": "6d19b0993c33bbff153ff32f5ffeb6e5afa7696017e75759b0109dd435df29e9"
+    "pyd_sha256": "a70e6422a826ee7899eafdc3fafce61603209389f8035159db187f2049bf6687"
 }
