@@ -3,8 +3,8 @@
 A lightweight, transparent glass desktop widget shell for Windows.
 
 - **Website:** https://chelitwo.github.io/desktop_widgets_releases/
-- **Download Installer (v0.7.0):** https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/desktop_widgets_installer.exe
-- **Latest App Release:** https://github.com/chelitwo/desktop_widgets_releases/releases/tag/v0.7.0
+- **Download Installer (v0.7.1):** https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.1/desktop_widgets_installer.exe
+- **Latest App Release:** https://github.com/chelitwo/desktop_widgets_releases/releases/tag/v0.7.1
 - **App Manifest:** https://chelitwo.github.io/desktop_widgets_releases/app_manifest.json
 - **Catalog Manifest:** https://chelitwo.github.io/desktop_widgets_releases/catalog_manifest.json
 
@@ -33,7 +33,7 @@ Available on demand via **Online Catalog**:
 - **Sysmon** (`v1.2.2`) — Live CPU, RAM, disk & uptime monitor (zero dependencies)
 - **Todo** (`v1.0.2`) — Lightweight glass checklist with persistent tasks & quick-add
 - **Wallpaper** (`v1.3.3`) — Quick desktop remote for the built-in Wallpaper Manager
-- **Weather** (`v0.5.0`) — Editorial glass weather with vector icons, feels-like, humidity & wind
+- **Weather** (`v0.5.1`) — Editorial glass weather with vector icons, feels-like, humidity & wind
 
 ## Note on Distribution
 This public repository hosts only the static website, split manifests (`app_manifest.json`, `catalog_manifest.json`, `catalog/*.json`), and compiled release binaries.

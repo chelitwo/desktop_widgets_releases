@@ -15,16 +15,21 @@
             "pyd_sha256": "e10043a3f1057fd4f8830c499ba2284687ede6d6b6a115606342df46ab5f5400"
         },
         "clock": {
-            "tag": "v0.7.0",
+            "tag": "v0.7.1",
             "filename": "widget_clock.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_clock.zip",
-            "sha256": "c925cebd1fffff696375e4456cff2996c964969837a4acdbaeed9aa93a47d691",
-            "size": 132036,
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.1/widget_clock.zip",
+            "sha256": "c9c7fbf7386623699a5ab2e37f74548d08d7cc1d33a199f33018d17846f40066",
+            "size": 132038,
             "version": "0.4.2",
             "min_app_version": "0.4.0",
             "bundled": true,
             "description": "Digital clock & date (double-click for seconds)",
-            "pyd_sha256": "4c7b63ec5c77a2ee5ee37eb207b95f89947af44dd7cfcd3cd540b6b6fbbdb154"
+            "default_size": [
+                240,
+                120
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/clock.png",
+            "pyd_sha256": "93ce7c71e9295f79dbe7f6968f4578fcdad456efd16d7c49645023ac19291af4"
         },
         "counter": {
             "tag": "v0.7.0",
@@ -147,16 +152,21 @@
             "pyd_sha256": "72117e85ad056eec25ce920002f88d32e4870395af4b13467736ac9eb85cb514"
         },
         "weather": {
-            "tag": "v0.7.0",
+            "tag": "v0.7.1",
             "filename": "widget_weather.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_weather.zip",
-            "sha256": "3cf62218f5fd4940c51eba8c83c058c715ca1b0d14a57eae66af3ceae98436e3",
-            "size": 191563,
-            "version": "0.5.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.1/widget_weather.zip",
+            "sha256": "2b2cff36199b79592895aa26fc9fcd12d6f7e88b63d4b4a87d4a6cf599e74d35",
+            "size": 192384,
+            "version": "0.5.1",
             "min_app_version": "0.4.0",
             "bundled": false,
             "description": "Editorial glass weather with vector icons, feels-like, humidity & wind",
-            "pyd_sha256": "1eeecc6952fae5087c8a38232383a340daf2bca25051c561ef4497d6c8178180"
+            "default_size": [
+                240,
+                200
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/weather.png",
+            "pyd_sha256": "5e65530b1e4d3f5898b67bfa1141142abc7d1e9fceb3804db1e2dfa6746d78f4"
         }
     }
 }
