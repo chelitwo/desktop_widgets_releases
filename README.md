@@ -3,8 +3,8 @@
 A lightweight, transparent glass desktop widget shell for Windows.
 
 - **Website:** https://chelitwo.github.io/desktop_widgets_releases/
-- **Download Installer (v0.7.2):** https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/desktop_widgets_installer.exe
-- **Latest App Release:** https://github.com/chelitwo/desktop_widgets_releases/releases/tag/v0.7.2
+- **Download Installer (v0.7.3):** https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/desktop_widgets_installer.exe
+- **Latest App Release:** https://github.com/chelitwo/desktop_widgets_releases/releases/tag/v0.7.3
 - **App Manifest:** https://chelitwo.github.io/desktop_widgets_releases/app_manifest.json
 - **Catalog Manifest:** https://chelitwo.github.io/desktop_widgets_releases/catalog_manifest.json
 
@@ -23,6 +23,7 @@ Bundled by default in the installer:
 
 Available on demand via **Online Catalog**:
 - **Calendar** (`v1.0.3`) — Minimal glass monthly calendar with today highlight & month navigation
+- **Clipboard** (`v1.0.0`) — Live clipboard history with one-click copy (zero dependencies)
 - **Counter** (`v1.0.1`) — Minimal glass tally counter with persistent count & custom title
 - **Media** (`v1.1.4`) — Windows Now Playing & media controls (zero dependencies)
 - **Netmon** (`v1.0.2`) — Pure-Win32 live download & upload sparklines with session totals
@@ -31,6 +32,7 @@ Available on demand via **Online Catalog**:
 - **Pomodoro** (`v1.1.3`) — Focus & break Pomodoro timer (25/5 min)
 - **Sunmoon** (`v1.0.3`) — Daylight arc, sunrise/sunset, golden hour & live moon phase
 - **Sysmon** (`v1.2.3`) — Live CPU, RAM, disk & uptime monitor (zero dependencies)
+- **Timer** (`v1.0.0`) — Dual-mode stopwatch with laps & countdown timer presets
 - **Todo** (`v1.0.2`) — Lightweight glass checklist with persistent tasks & quick-add
 - **Wallpaper** (`v1.3.4`) — Quick desktop remote for the built-in Wallpaper Manager
 - **Weather** (`v0.5.2`) — Editorial glass weather with vector icons, feels-like, humidity & wind

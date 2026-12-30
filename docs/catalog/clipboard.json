@@ -1,0 +1,17 @@
+{
+    "tag": "v0.7.3",
+    "filename": "widget_clipboard.zip",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.3/widget_clipboard.zip",
+    "sha256": "cb795424378ad81b49aee5e0e9d4e1438a173968c83a78de34d8c8be7595e22d",
+    "size": 160079,
+    "version": "1.0.0",
+    "min_app_version": "0.7.0",
+    "bundled": false,
+    "description": "Live clipboard history with one-click copy (zero dependencies)",
+    "default_size": [
+        260,
+        240
+    ],
+    "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/clipboard.png",
+    "pyd_sha256": "83f47efbe7cab688823ed56378f9ca43b80c4a3b5350a5227766e87859cdd530"
+}

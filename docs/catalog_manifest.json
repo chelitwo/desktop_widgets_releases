@@ -14,12 +14,29 @@
             "description": "Minimal glass monthly calendar with today highlight & month navigation",
             "pyd_sha256": "e10043a3f1057fd4f8830c499ba2284687ede6d6b6a115606342df46ab5f5400"
         },
+        "clipboard": {
+            "tag": "v0.7.3",
+            "filename": "widget_clipboard.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.3/widget_clipboard.zip",
+            "sha256": "cb795424378ad81b49aee5e0e9d4e1438a173968c83a78de34d8c8be7595e22d",
+            "size": 160079,
+            "version": "1.0.0",
+            "min_app_version": "0.7.0",
+            "bundled": false,
+            "description": "Live clipboard history with one-click copy (zero dependencies)",
+            "default_size": [
+                260,
+                240
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/clipboard.png",
+            "pyd_sha256": "83f47efbe7cab688823ed56378f9ca43b80c4a3b5350a5227766e87859cdd530"
+        },
         "clock": {
-            "tag": "v0.7.2",
+            "tag": "v0.7.3",
             "filename": "widget_clock.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/widget_clock.zip",
-            "sha256": "8dfa05ef6bd727bb9eeb5d8eaf32b7cfea4a1c81100ddeb0dd7ebf68f91dcea2",
-            "size": 133510,
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.3/widget_clock.zip",
+            "sha256": "7dc9d2caa419126d2dee287f6df2456330a454f9f575ebc4b7060a169a2df425",
+            "size": 133509,
             "version": "0.4.3",
             "min_app_version": "0.4.0",
             "bundled": true,
@@ -29,7 +46,7 @@
                 120
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/clock.png",
-            "pyd_sha256": "cdae4d19eafc7f1d474c304fae9e35152b3ef84f59c04279b87415150ec6b94a"
+            "pyd_sha256": "eec78ceca5b3b6dc9cb667239ab7dcdb2b31e58a11359bc34fcc38dc63a5df9f"
         },
         "counter": {
             "tag": "v0.7.0",
@@ -151,6 +168,23 @@
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/sysmon.png",
             "pyd_sha256": "f0907fa79b82de677c6863540885db0b3d6d1a0426ec3485c16bc94324a4a36a"
+        },
+        "timer": {
+            "tag": "v0.7.3",
+            "filename": "widget_timer.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.3/widget_timer.zip",
+            "sha256": "4dfeb04fe092b810a0e3a436dd07fc918f545e3657b8a8ccccc23ded5dcaa968",
+            "size": 173266,
+            "version": "1.0.0",
+            "min_app_version": "0.7.0",
+            "bundled": false,
+            "description": "Dual-mode stopwatch with laps & countdown timer presets",
+            "default_size": [
+                260,
+                220
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/timer.png",
+            "pyd_sha256": "4ab514e195cc01ffc0586e5185686bf41c8f25d66644e5f3169d1a0fa5129439"
         },
         "todo": {
             "tag": "v0.7.0",
