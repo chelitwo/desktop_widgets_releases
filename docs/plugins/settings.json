@@ -1,0 +1,11 @@
+{
+    "tag": "v0.9.3",
+    "filename": "plugin_settings.zip",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/plugin_settings.zip",
+    "sha256": "d642a11d50d1374e102cf864c3d266c87ef514f7e1722ccafdbc22412056a472",
+    "size": 365097,
+    "version": "1.0.0",
+    "min_app_version": "0.9.2",
+    "description": "Desktop Widgets Settings companion UI",
+    "pyd_sha256": "7a27f20bb6f900010920e0d271d6a393c819d63d8f088269e0793c80770d7ebd"
+}

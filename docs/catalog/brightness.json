@@ -1,10 +1,10 @@
 {
-    "tag": "v0.8.1",
+    "tag": "v0.9.3",
     "filename": "widget_brightness.zip",
-    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.1/widget_brightness.zip",
-    "sha256": "1603ded64233d5894648d1fdd3ca26dc9aa4b7385481ed34cd4e636ea23146ab",
-    "size": 195504,
-    "version": "1.0.0",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_brightness.zip",
+    "sha256": "2eb00c494d1e1091ce8f735058a7584591125e35f7c27759c4883dba17a2fcd3",
+    "size": 205463,
+    "version": "1.0.1",
     "min_app_version": "0.8.0",
     "bundled": false,
     "description": "Pure-Win32 vertical brightness slider with auto-brightness toggle (zero dependencies)",
@@ -13,5 +13,5 @@
         240
     ],
     "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/brightness.png",
-    "pyd_sha256": "78befb61ef5e4b74fd941d344a707e00968899dcb5c9ae831bd2dc15bfedc1a4"
+    "pyd_sha256": "2396dca9bcb67372571e92009e3ba3ae864a27e379cd48d690610b11263dabf2"
 }

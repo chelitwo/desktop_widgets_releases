@@ -283,6 +283,21 @@
     }
   }
 
+  function isSafeHttpsUrl(url) {
+    try {
+      const parsed = new URL(String(url || ""));
+      if (parsed.protocol !== "https:") return false;
+      const h = parsed.hostname.toLowerCase();
+      return (
+        h === "github.com" ||
+        h === "chelitwo.github.io" ||
+        h.endsWith(".githubusercontent.com")
+      );
+    } catch (_e) {
+      return false;
+    }
+  }
+
   async function hydrateFromManifest() {
     try {
       const [appResult, catResult] = await Promise.allSettled([
@@ -301,22 +316,28 @@
 
       const btnInst = document.getElementById("btn-installer");
       const szInst = document.getElementById("sz-installer");
-      if (appManifest && appManifest.installer && appManifest.installer.url) {
-        if (btnInst) btnInst.href = appManifest.installer.url;
+      if (appManifest && appManifest.installer && isSafeHttpsUrl(appManifest.installer.url)) {
+        if (btnInst) {
+          btnInst.href = appManifest.installer.url;
+          btnInst.rel = "noopener noreferrer";
+        }
         if (szInst) szInst.textContent = formatBytes(appManifest.installer.size);
       }
 
       const btnPort = document.getElementById("btn-portable");
       const szPort = document.getElementById("sz-portable");
-      if (appManifest && appManifest.app && appManifest.app.url) {
-        if (btnPort) btnPort.href = appManifest.app.url;
+      if (appManifest && appManifest.app && isSafeHttpsUrl(appManifest.app.url)) {
+        if (btnPort) {
+          btnPort.href = appManifest.app.url;
+          btnPort.rel = "noopener noreferrer";
+        }
         if (szPort) szPort.textContent = formatBytes(appManifest.app.size);
       }
 
       const tbody = document.getElementById("spec-tbody");
       if (tbody) {
         const rows = [];
-        if (appManifest && appManifest.installer && appManifest.installer.url) {
+        if (appManifest && appManifest.installer && isSafeHttpsUrl(appManifest.installer.url)) {
           rows.push({
             file: appManifest.installer.filename,
             desc: "Onefile Windows installer (no admin required)",
@@ -324,7 +345,7 @@
             url: appManifest.installer.url,
           });
         }
-        if (appManifest && appManifest.app && appManifest.app.url) {
+        if (appManifest && appManifest.app && isSafeHttpsUrl(appManifest.app.url)) {
           rows.push({
             file: appManifest.app.filename,
             desc: "Portable standalone bundle + all bundled widgets",
@@ -332,11 +353,24 @@
             url: appManifest.app.url,
           });
         }
+        const plugins = catalogManifest && catalogManifest.plugins;
+        if (plugins && typeof plugins === "object") {
+          Object.keys(plugins).sort().forEach((name) => {
+            const p = plugins[name];
+            if (!p || !isSafeHttpsUrl(p.url)) return;
+            rows.push({
+              file: p.filename,
+              desc: p.description || `${name} core plugin`,
+              size: formatBytes(p.size),
+              url: p.url,
+            });
+          });
+        }
         const widgets = catalogManifest && catalogManifest.widgets;
         if (widgets && typeof widgets === "object") {
           Object.keys(widgets).sort().forEach((name) => {
             const w = widgets[name];
-            if (!w || !w.url) return;
+            if (!w || !isSafeHttpsUrl(w.url)) return;
             rows.push({
               file: w.filename,
               desc: w.description || `${name} widget`,
@@ -364,6 +398,7 @@
             const tdLink = document.createElement("td");
             const a = document.createElement("a");
             a.href = r.url;
+            a.rel = "noopener noreferrer";
             a.textContent = "Get";
             tdLink.appendChild(a);
 

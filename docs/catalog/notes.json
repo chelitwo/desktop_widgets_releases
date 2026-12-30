@@ -1,10 +1,10 @@
 {
-    "tag": "v0.8.4",
+    "tag": "v0.9.3",
     "filename": "widget_notes.zip",
-    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.4/widget_notes.zip",
-    "sha256": "b43b9171b7ba22dbd2d796f796b39835eece9916d28d9ee5a1106400d483b5e1",
-    "size": 158369,
-    "version": "1.0.3",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_notes.zip",
+    "sha256": "bef4c0e836d8f7cf10ba20d5c91b9e3dd3f06dc3634aeb11a8a704a224f7d36d",
+    "size": 158831,
+    "version": "1.0.4",
     "min_app_version": "0.8.4",
     "bundled": false,
     "description": "Lightweight glass sticky note with auto-save & popup editor",
@@ -13,5 +13,5 @@
         220
     ],
     "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/notes.png",
-    "pyd_sha256": "eb05b75bce2e2810312b72f66ad4e6519afff4bd98b5c11438de391cfea52126"
+    "pyd_sha256": "741984c59be5db1b51e3563debe1ba56b3960f6f540b43f595303033d4056ae4"
 }

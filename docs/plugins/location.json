@@ -1,11 +1,11 @@
 {
-    "tag": "v0.9.0",
+    "tag": "v0.9.3",
     "filename": "plugin_location.zip",
-    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.0/plugin_location.zip",
-    "sha256": "719ebff4be9125adf904b924eadf5c4f83340d97dd05f43c4b0196f0ce367b9a",
-    "size": 594279,
-    "version": "1.0.0",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/plugin_location.zip",
+    "sha256": "5c53369dd18bc585a1c16b78b1381e6e6cca8e2fe72c809f4c29612f5d96e7f5",
+    "size": 597744,
+    "version": "1.0.1",
     "min_app_version": "0.9.0",
     "description": "Windows & IP geolocation service (QtPositioning)",
-    "pyd_sha256": "55f5593ae3778e6fe99ca4bf62d0ffab8d8f9c2b43b08b104cd666015b0afbe7"
+    "pyd_sha256": "2dce4d17b2cc557c3fbb48c3759d157f08efe68b77d9f2ba2909bf90c71f75c7"
 }

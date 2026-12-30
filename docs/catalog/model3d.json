@@ -1,10 +1,10 @@
 {
-    "tag": "v0.9.0",
+    "tag": "v0.9.3",
     "filename": "widget_model3d.zip",
-    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.0/widget_model3d.zip",
-    "sha256": "7258940abbdd69e02f261e53778507e3e4eee0af9ab88c9584d8428ea9bd75cb",
-    "size": 163254,
-    "version": "1.0.0",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_model3d.zip",
+    "sha256": "44763d91606868d9e1f5044da7e8500874156bc3001d0152d2979b1e08a260c8",
+    "size": 163710,
+    "version": "1.0.1",
     "min_app_version": "0.9.0",
     "bundled": false,
     "description": "Interactive 3D glass model viewer (built-in shapes & custom .stl files)",
@@ -16,5 +16,5 @@
     "requires_plugins": [
         "gl3d"
     ],
-    "pyd_sha256": "e178e4758d222559b5318aec0b85cf622bb36bab04b94e743f7251b97bf7f16f"
+    "pyd_sha256": "e068317eb984ee54c12dd0b9a769749fd49de5b1fd37ba0065ddc764d33d2748"
 }

@@ -1,10 +1,10 @@
 {
-    "tag": "v0.8.5",
+    "tag": "v0.9.3",
     "filename": "widget_calendar.zip",
-    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.5/widget_calendar.zip",
-    "sha256": "5fa9f8bf0f7171c87173c398496dc59de36de04d9d1ff6b309e0b63d9fccc457",
-    "size": 171955,
-    "version": "1.0.4",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_calendar.zip",
+    "sha256": "4e3d76020426d33396d99616d844308b2a1da1d774cf6f41da5a3f1c95a29664",
+    "size": 172348,
+    "version": "1.0.5",
     "min_app_version": "0.6.0",
     "bundled": false,
     "description": "Minimal glass monthly calendar with today highlight & month navigation",
@@ -13,5 +13,5 @@
         220
     ],
     "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/calendar.png",
-    "pyd_sha256": "e273aaa052d5626b0cfe7111d804aff7d3eb7534bad7322417d3208eb02f178b"
+    "pyd_sha256": "4b7fda1b984f52ce0ebcbd838f60a71094ded6c8df9dbd4287e7d03c58dcfa9f"
 }

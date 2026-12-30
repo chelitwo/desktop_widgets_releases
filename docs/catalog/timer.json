@@ -1,10 +1,10 @@
 {
-    "tag": "v0.7.3",
+    "tag": "v0.9.3",
     "filename": "widget_timer.zip",
-    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.3/widget_timer.zip",
-    "sha256": "4dfeb04fe092b810a0e3a436dd07fc918f545e3657b8a8ccccc23ded5dcaa968",
-    "size": 173266,
-    "version": "1.0.0",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_timer.zip",
+    "sha256": "e2d575de5532bc1fe1dae34d0aa103831f5338c6afd78ae66a6a591181551089",
+    "size": 173909,
+    "version": "1.0.1",
     "min_app_version": "0.7.0",
     "bundled": false,
     "description": "Dual-mode stopwatch with laps & countdown timer presets",
@@ -13,5 +13,5 @@
         220
     ],
     "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/timer.png",
-    "pyd_sha256": "4ab514e195cc01ffc0586e5185686bf41c8f25d66644e5f3169d1a0fa5129439"
+    "pyd_sha256": "6d24b96cd302a810a727ee34e9a0039ca9355d4aa9881dd7d0b5730b611c829d"
 }

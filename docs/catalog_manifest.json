@@ -3,12 +3,12 @@
     "python_tag": "cp314",
     "widgets": {
         "brightness": {
-            "tag": "v0.8.1",
+            "tag": "v0.9.3",
             "filename": "widget_brightness.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.1/widget_brightness.zip",
-            "sha256": "1603ded64233d5894648d1fdd3ca26dc9aa4b7385481ed34cd4e636ea23146ab",
-            "size": 195504,
-            "version": "1.0.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_brightness.zip",
+            "sha256": "2eb00c494d1e1091ce8f735058a7584591125e35f7c27759c4883dba17a2fcd3",
+            "size": 205463,
+            "version": "1.0.1",
             "min_app_version": "0.8.0",
             "bundled": false,
             "description": "Pure-Win32 vertical brightness slider with auto-brightness toggle (zero dependencies)",
@@ -17,15 +17,15 @@
                 240
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/brightness.png",
-            "pyd_sha256": "78befb61ef5e4b74fd941d344a707e00968899dcb5c9ae831bd2dc15bfedc1a4"
+            "pyd_sha256": "2396dca9bcb67372571e92009e3ba3ae864a27e379cd48d690610b11263dabf2"
         },
         "calendar": {
-            "tag": "v0.8.5",
+            "tag": "v0.9.3",
             "filename": "widget_calendar.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.5/widget_calendar.zip",
-            "sha256": "5fa9f8bf0f7171c87173c398496dc59de36de04d9d1ff6b309e0b63d9fccc457",
-            "size": 171955,
-            "version": "1.0.4",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_calendar.zip",
+            "sha256": "4e3d76020426d33396d99616d844308b2a1da1d774cf6f41da5a3f1c95a29664",
+            "size": 172348,
+            "version": "1.0.5",
             "min_app_version": "0.6.0",
             "bundled": false,
             "description": "Minimal glass monthly calendar with today highlight & month navigation",
@@ -34,15 +34,15 @@
                 220
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/calendar.png",
-            "pyd_sha256": "e273aaa052d5626b0cfe7111d804aff7d3eb7534bad7322417d3208eb02f178b"
+            "pyd_sha256": "4b7fda1b984f52ce0ebcbd838f60a71094ded6c8df9dbd4287e7d03c58dcfa9f"
         },
         "clipboard": {
-            "tag": "v0.7.3",
+            "tag": "v0.9.3",
             "filename": "widget_clipboard.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.3/widget_clipboard.zip",
-            "sha256": "cb795424378ad81b49aee5e0e9d4e1438a173968c83a78de34d8c8be7595e22d",
-            "size": 160079,
-            "version": "1.0.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_clipboard.zip",
+            "sha256": "eb3cc7356f6db82e1ba0efdd820ba083471f7c2a170f7443274bde260019462a",
+            "size": 161512,
+            "version": "1.0.1",
             "min_app_version": "0.7.0",
             "bundled": false,
             "description": "Live clipboard history with one-click copy (zero dependencies)",
@@ -51,15 +51,15 @@
                 240
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/clipboard.png",
-            "pyd_sha256": "83f47efbe7cab688823ed56378f9ca43b80c4a3b5350a5227766e87859cdd530"
+            "pyd_sha256": "87d5405f648aa955a5df7de5e5e3c9a8e44d653a2546b5ebfdad068253feafd1"
         },
         "clock": {
-            "tag": "v0.9.1",
+            "tag": "v0.9.3",
             "filename": "widget_clock.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.1/widget_clock.zip",
-            "sha256": "5bb0d8f74d931cd84432e7f3f5eb7ea2724c4d23a001108c4690bd97ada3e4b5",
-            "size": 138700,
-            "version": "0.4.4",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_clock.zip",
+            "sha256": "0ffdc2472c93cfc04137a9c788d0d26f54391902dd0e5c290d714747960ff6a4",
+            "size": 140414,
+            "version": "0.4.5",
             "min_app_version": "0.4.0",
             "bundled": true,
             "description": "Digital clock & date (double-click for seconds)",
@@ -68,15 +68,15 @@
                 120
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/clock.png",
-            "pyd_sha256": "804d31d07b5b4a5f6635be67cdd0692119be14c8aeb1f2129bd4f9a3cca793cd"
+            "pyd_sha256": "857d7c631529db19306b204dd9f0bf7c639c6dba7554afa0bb98fb60c4c1ce37"
         },
         "counter": {
-            "tag": "v0.8.4",
+            "tag": "v0.9.3",
             "filename": "widget_counter.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.4/widget_counter.zip",
-            "sha256": "5c47fd836c15465bcf4756f51f2aa361202fd7e1f3fa8fbb2c13833c9aad488e",
-            "size": 162465,
-            "version": "1.0.3",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_counter.zip",
+            "sha256": "e9705ade46ed44e607f35e8c85439a8345df727b7448d231a2fb0675cefd63ad",
+            "size": 162717,
+            "version": "1.0.4",
             "min_app_version": "0.8.4",
             "bundled": false,
             "description": "Minimal glass tally counter with persistent count & custom title",
@@ -85,15 +85,15 @@
                 160
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/counter.png",
-            "pyd_sha256": "246af5695113d24f805f5c52023d4e19c4889b97b2ad53058596501cdf32fb12"
+            "pyd_sha256": "a858d117296e90ee862077a2622e41b3b7b6d867c2c677f990430c374fce7922"
         },
         "media": {
-            "tag": "v0.8.5",
+            "tag": "v0.9.3",
             "filename": "widget_media.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.5/widget_media.zip",
-            "sha256": "e2afb210f079bae6ca6b825a90f6d31b0122bc56832be2c0e203e0a2e87a4b5d",
-            "size": 252720,
-            "version": "1.1.6",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_media.zip",
+            "sha256": "22c22088b2ef296c2e1b1a180fd2402a9e0b3d9e72f799901248af4c63df805f",
+            "size": 286960,
+            "version": "1.1.7",
             "min_app_version": "0.4.0",
             "bundled": false,
             "description": "Windows Now Playing & media controls (zero dependencies)",
@@ -102,15 +102,15 @@
                 140
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/media.png",
-            "pyd_sha256": "c03bc7319124d86524219f2cd5e848295acdfffd955fff94c3cf2327d84921a2"
+            "pyd_sha256": "996da6eb8551d672a2920bc175177ff2af53be3ccc2cffe6a3012fd443f3763e"
         },
         "model3d": {
-            "tag": "v0.9.0",
+            "tag": "v0.9.3",
             "filename": "widget_model3d.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.0/widget_model3d.zip",
-            "sha256": "7258940abbdd69e02f261e53778507e3e4eee0af9ab88c9584d8428ea9bd75cb",
-            "size": 163254,
-            "version": "1.0.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_model3d.zip",
+            "sha256": "44763d91606868d9e1f5044da7e8500874156bc3001d0152d2979b1e08a260c8",
+            "size": 163710,
+            "version": "1.0.1",
             "min_app_version": "0.9.0",
             "bundled": false,
             "description": "Interactive 3D glass model viewer (built-in shapes & custom .stl files)",
@@ -122,7 +122,7 @@
             "requires_plugins": [
                 "gl3d"
             ],
-            "pyd_sha256": "e178e4758d222559b5318aec0b85cf622bb36bab04b94e743f7251b97bf7f16f"
+            "pyd_sha256": "e068317eb984ee54c12dd0b9a769749fd49de5b1fd37ba0065ddc764d33d2748"
         },
         "netmon": {
             "tag": "v0.7.2",
@@ -142,12 +142,12 @@
             "pyd_sha256": "e5b12720afc2d4fbce17255c4e2fcdf539a49e92d5ad141bb7f479d61083cdd3"
         },
         "news": {
-            "tag": "v0.8.3",
+            "tag": "v0.9.3",
             "filename": "widget_news.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.3/widget_news.zip",
-            "sha256": "2a41defbcc69c0e3c775a8678f004c9b9e135afa4a37b7526e1e17b3a8869962",
-            "size": 149981,
-            "version": "0.4.6",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_news.zip",
+            "sha256": "5d058ee2f04fb678b78c92c6f55f03bc94021087e62f7e23c0ab9b0ac14588e8",
+            "size": 152504,
+            "version": "0.4.7",
             "min_app_version": "0.4.0",
             "bundled": false,
             "description": "BBC World News RSS reader",
@@ -156,15 +156,15 @@
                 220
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/news.png",
-            "pyd_sha256": "9715b534371edad0ce8424794d600f1d458f9103aba295e4ff2237f3d66c3489"
+            "pyd_sha256": "1776593f646dedf6473a6d63fab32c1dd55c0b607e4ad5e12ee39d2fc2f8a7ff"
         },
         "notes": {
-            "tag": "v0.8.4",
+            "tag": "v0.9.3",
             "filename": "widget_notes.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.4/widget_notes.zip",
-            "sha256": "b43b9171b7ba22dbd2d796f796b39835eece9916d28d9ee5a1106400d483b5e1",
-            "size": 158369,
-            "version": "1.0.3",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_notes.zip",
+            "sha256": "bef4c0e836d8f7cf10ba20d5c91b9e3dd3f06dc3634aeb11a8a704a224f7d36d",
+            "size": 158831,
+            "version": "1.0.4",
             "min_app_version": "0.8.4",
             "bundled": false,
             "description": "Lightweight glass sticky note with auto-save & popup editor",
@@ -173,32 +173,32 @@
                 220
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/notes.png",
-            "pyd_sha256": "eb05b75bce2e2810312b72f66ad4e6519afff4bd98b5c11438de391cfea52126"
+            "pyd_sha256": "741984c59be5db1b51e3563debe1ba56b3960f6f540b43f595303033d4056ae4"
         },
         "pomodoro": {
-            "tag": "v0.7.0",
+            "tag": "v0.9.3",
             "filename": "widget_pomodoro.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_pomodoro.zip",
-            "sha256": "bad35aa353bc2c7bce36203191ba2e411c1e07e45303c106d831cfa7f4e6012c",
-            "size": 164868,
-            "version": "1.1.3",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_pomodoro.zip",
+            "sha256": "c37ba03e9bbdfb906c5fb791a7289927e3fd54cadf0ce7f9f602627fbf42ebdb",
+            "size": 164983,
+            "version": "1.1.4",
             "min_app_version": "0.4.0",
             "bundled": false,
             "description": "Focus & break Pomodoro timer (25/5 min)",
-            "pyd_sha256": "611afc66e07e15b9e6feb812eeaee157fa226bae27889a69203a5904db2c11fb",
             "default_size": [
                 240,
                 200
             ],
-            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/pomodoro.png"
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/pomodoro.png",
+            "pyd_sha256": "b842c59bb9f0a3487979dd97bead20c72ea53e2d08a8659a0007b6bcc4c8aca1"
         },
         "sunmoon": {
-            "tag": "v0.9.0",
+            "tag": "v0.9.3",
             "filename": "widget_sunmoon.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.0/widget_sunmoon.zip",
-            "sha256": "a906973ead2e1b7f37cf501149d95e95d84598a751fd265aab95984ca2e21699",
-            "size": 207791,
-            "version": "1.0.5",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_sunmoon.zip",
+            "sha256": "5652221ab711316c942c4d78b472f5d01fee5c1d0a949fe571b0d5dff299fafb",
+            "size": 208392,
+            "version": "1.0.6",
             "min_app_version": "0.6.0",
             "bundled": false,
             "description": "Daylight arc, sunrise/sunset, golden hour & live moon phase",
@@ -210,15 +210,15 @@
             "requires_plugins": [
                 "location"
             ],
-            "pyd_sha256": "073d6c134c6bc4e681291fc27bf6e051bc8b8b7aee27358c5eba4376ce1d3567"
+            "pyd_sha256": "d141609bba99c5da766bdc50277f29eb77e434b9a7a34d36d79481c02207a0c1"
         },
         "sysmon": {
-            "tag": "v0.7.2",
+            "tag": "v0.9.3",
             "filename": "widget_sysmon.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/widget_sysmon.zip",
-            "sha256": "4414b3b5e79b1042b3e99f502b5db48d9da7dcfed98348190f4a4847111e58f6",
-            "size": 202288,
-            "version": "1.2.3",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_sysmon.zip",
+            "sha256": "d4b3504349a9ca4f62fcaadffcbd3a0ff5d7d9369d4098fefc37b0973a80eea2",
+            "size": 206114,
+            "version": "1.2.4",
             "min_app_version": "0.4.0",
             "bundled": false,
             "description": "Live CPU, RAM, disk & uptime monitor (zero dependencies)",
@@ -227,15 +227,15 @@
                 240
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/sysmon.png",
-            "pyd_sha256": "f0907fa79b82de677c6863540885db0b3d6d1a0426ec3485c16bc94324a4a36a"
+            "pyd_sha256": "69189e5653e60f6e53bc65514dbbf1723d8dc549db706d9fca0a26029b4a209b"
         },
         "timer": {
-            "tag": "v0.7.3",
+            "tag": "v0.9.3",
             "filename": "widget_timer.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.3/widget_timer.zip",
-            "sha256": "4dfeb04fe092b810a0e3a436dd07fc918f545e3657b8a8ccccc23ded5dcaa968",
-            "size": 173266,
-            "version": "1.0.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_timer.zip",
+            "sha256": "e2d575de5532bc1fe1dae34d0aa103831f5338c6afd78ae66a6a591181551089",
+            "size": 173909,
+            "version": "1.0.1",
             "min_app_version": "0.7.0",
             "bundled": false,
             "description": "Dual-mode stopwatch with laps & countdown timer presets",
@@ -244,15 +244,15 @@
                 220
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/timer.png",
-            "pyd_sha256": "4ab514e195cc01ffc0586e5185686bf41c8f25d66644e5f3169d1a0fa5129439"
+            "pyd_sha256": "6d24b96cd302a810a727ee34e9a0039ca9355d4aa9881dd7d0b5730b611c829d"
         },
         "todo": {
-            "tag": "v0.8.4",
+            "tag": "v0.9.3",
             "filename": "widget_todo.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.4/widget_todo.zip",
-            "sha256": "8b6d309db91f2325c8cdc7ec512b2f2fee4dd8b3622583f25929655f21e1d3c6",
-            "size": 185819,
-            "version": "1.0.4",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_todo.zip",
+            "sha256": "ec3ddfa11749be96d29a9b2648c225ff728bec5a3aa27396ed56e1f9e9477b04",
+            "size": 186278,
+            "version": "1.0.5",
             "min_app_version": "0.8.4",
             "bundled": false,
             "description": "Lightweight glass checklist with persistent tasks & quick-add",
@@ -261,15 +261,15 @@
                 260
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/todo.png",
-            "pyd_sha256": "8f979abb56ecd60e991116d20f29a0cdc24d0f8739eb1453dbc2100d0d7792b1"
+            "pyd_sha256": "931bd32a9f0925d2491cbb7b663ce172b8ce5e9da19c7cd3c16fc79cc4719499"
         },
         "volume": {
-            "tag": "v0.8.1",
+            "tag": "v0.9.3",
             "filename": "widget_volume.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.1/widget_volume.zip",
-            "sha256": "7e15fbe7646f9a1a28b39c597c9cfe0e66de29dd05040b02738215c811c46f14",
-            "size": 191694,
-            "version": "1.0.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_volume.zip",
+            "sha256": "a8d47f0e2f4a56b676eef6fc83cb2474e2c1eb0c7e01fd4637e96a08df57609c",
+            "size": 219079,
+            "version": "1.0.1",
             "min_app_version": "0.8.0",
             "bundled": false,
             "description": "Pure-Win32 vertical master volume slider & mute toggle (zero dependencies)",
@@ -278,15 +278,15 @@
                 240
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/volume.png",
-            "pyd_sha256": "812f423d97ccf1d96ea3ab90ee563f8e89990dc6bd3a98614e5a367119c6f0ef"
+            "pyd_sha256": "1a907be0138ccf4a5f3107483f9aa569571c609c2e03f90f2efbd2066f90bcba"
         },
         "wallpaper": {
-            "tag": "v0.7.2",
+            "tag": "v0.9.3",
             "filename": "widget_wallpaper.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/widget_wallpaper.zip",
-            "sha256": "b408b5d3048065cbd0c7da6762eeaa9a31dcbbe7885bde791936a13f61508444",
-            "size": 137422,
-            "version": "1.3.4",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_wallpaper.zip",
+            "sha256": "f49180b3783a315d6f622235e35ee4a68a20750af0299c7fbd0cbd7ad7cd51e2",
+            "size": 137452,
+            "version": "1.3.5",
             "min_app_version": "0.5.0",
             "bundled": false,
             "description": "Quick desktop remote for the built-in Wallpaper Manager",
@@ -295,15 +295,15 @@
                 120
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/wallpaper.png",
-            "pyd_sha256": "0c286ec561b9cd7cd70696c62ba8c179479d0ae8f4f6565f8f2e0d158724e3b0"
+            "pyd_sha256": "3bb4635140b128446de550bca4fd866dd7fa35fd49f572945d73ee5a97ffa671"
         },
         "weather": {
-            "tag": "v0.9.0",
+            "tag": "v0.9.3",
             "filename": "widget_weather.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.0/widget_weather.zip",
-            "sha256": "bf6fb551c75731e0d7b839fa73558d6b0358a8e613cfb20541a6386cb72453ab",
-            "size": 192462,
-            "version": "0.5.4",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_weather.zip",
+            "sha256": "bfb9b96cff31b67f84abb021ec7cc7e1892a684fb4219b33cb2e13feef7f850c",
+            "size": 192742,
+            "version": "0.5.5",
             "min_app_version": "0.4.0",
             "bundled": false,
             "description": "Editorial glass weather with vector icons, feels-like, humidity & wind",
@@ -315,31 +315,42 @@
             "requires_plugins": [
                 "location"
             ],
-            "pyd_sha256": "f53631bc6924ed21a8bb2f564095c786323c2e5a93b76980057f4db802e69cee"
+            "pyd_sha256": "2177ef5531a08a94aa13508d27590ab71143edb35b83d7bd155b0a9de1effbf5"
         }
     },
     "plugins": {
         "gl3d": {
-            "tag": "v0.9.0",
+            "tag": "v0.9.3",
             "filename": "plugin_gl3d.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.0/plugin_gl3d.zip",
-            "sha256": "b7186236b6c49a131eceaf4062a3ea0ee1798d681dc39ed75252274f96825fda",
-            "size": 2879121,
-            "version": "1.0.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/plugin_gl3d.zip",
+            "sha256": "d0f7f69b79727b6fb2f1b9bcbeea473ec0a8212a3ae4bd5dc219994725d0f432",
+            "size": 2883787,
+            "version": "1.0.1",
             "min_app_version": "0.9.0",
             "description": "OpenGL 3.3 Core translucent 3D glass mesh engine & STL loader",
-            "pyd_sha256": "60dfce56ef1997c7d49be02ea86f01055ac24413ee1eeea039973e4bfd2542c4"
+            "pyd_sha256": "4c4629d1a76c6555df4c8f400ad291f1c75dd93b26af98e05fffab0459e1b07c"
         },
         "location": {
-            "tag": "v0.9.0",
+            "tag": "v0.9.3",
             "filename": "plugin_location.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.0/plugin_location.zip",
-            "sha256": "719ebff4be9125adf904b924eadf5c4f83340d97dd05f43c4b0196f0ce367b9a",
-            "size": 594279,
-            "version": "1.0.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/plugin_location.zip",
+            "sha256": "5c53369dd18bc585a1c16b78b1381e6e6cca8e2fe72c809f4c29612f5d96e7f5",
+            "size": 597744,
+            "version": "1.0.1",
             "min_app_version": "0.9.0",
             "description": "Windows & IP geolocation service (QtPositioning)",
-            "pyd_sha256": "55f5593ae3778e6fe99ca4bf62d0ffab8d8f9c2b43b08b104cd666015b0afbe7"
+            "pyd_sha256": "2dce4d17b2cc557c3fbb48c3759d157f08efe68b77d9f2ba2909bf90c71f75c7"
+        },
+        "settings": {
+            "tag": "v0.9.3",
+            "filename": "plugin_settings.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/plugin_settings.zip",
+            "sha256": "d642a11d50d1374e102cf864c3d266c87ef514f7e1722ccafdbc22412056a472",
+            "size": 365097,
+            "version": "1.0.0",
+            "min_app_version": "0.9.2",
+            "description": "Desktop Widgets Settings companion UI",
+            "pyd_sha256": "7a27f20bb6f900010920e0d271d6a393c819d63d8f088269e0793c80770d7ebd"
         }
     }
 }

@@ -1,10 +1,10 @@
 {
-    "tag": "v0.8.5",
+    "tag": "v0.9.3",
     "filename": "widget_media.zip",
-    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.5/widget_media.zip",
-    "sha256": "e2afb210f079bae6ca6b825a90f6d31b0122bc56832be2c0e203e0a2e87a4b5d",
-    "size": 252720,
-    "version": "1.1.6",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.9.3/widget_media.zip",
+    "sha256": "22c22088b2ef296c2e1b1a180fd2402a9e0b3d9e72f799901248af4c63df805f",
+    "size": 286960,
+    "version": "1.1.7",
     "min_app_version": "0.4.0",
     "bundled": false,
     "description": "Windows Now Playing & media controls (zero dependencies)",
@@ -13,5 +13,5 @@
         140
     ],
     "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/media.png",
-    "pyd_sha256": "c03bc7319124d86524219f2cd5e848295acdfffd955fff94c3cf2327d84921a2"
+    "pyd_sha256": "996da6eb8551d672a2920bc175177ff2af53be3ccc2cffe6a3012fd443f3763e"
 }
