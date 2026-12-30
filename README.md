@@ -3,8 +3,8 @@
 A lightweight, transparent glass desktop widget shell for Windows.
 
 - **Website:** https://chelitwo.github.io/desktop_widgets_releases/
-- **Download Installer (v0.8.1):** https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/desktop_widgets_installer.exe
-- **Latest App Release:** https://github.com/chelitwo/desktop_widgets_releases/releases/tag/v0.8.1
+- **Download Installer (v0.8.3):** https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/desktop_widgets_installer.exe
+- **Latest App Release:** https://github.com/chelitwo/desktop_widgets_releases/releases/tag/v0.8.3
 - **App Manifest:** https://chelitwo.github.io/desktop_widgets_releases/app_manifest.json
 - **Catalog Manifest:** https://chelitwo.github.io/desktop_widgets_releases/catalog_manifest.json
 
@@ -25,16 +25,16 @@ Available on demand via **Online Catalog**:
 - **Brightness** (`v1.0.0`) — Pure-Win32 vertical brightness slider with auto-brightness toggle (zero dependencies)
 - **Calendar** (`v1.0.3`) — Minimal glass monthly calendar with today highlight & month navigation
 - **Clipboard** (`v1.0.0`) — Live clipboard history with one-click copy (zero dependencies)
-- **Counter** (`v1.0.1`) — Minimal glass tally counter with persistent count & custom title
+- **Counter** (`v1.0.2`) — Minimal glass tally counter with persistent count & custom title
 - **Media** (`v1.1.4`) — Windows Now Playing & media controls (zero dependencies)
 - **Netmon** (`v1.0.2`) — Pure-Win32 live download & upload sparklines with session totals
-- **News** (`v0.4.5`) — BBC World News RSS reader
+- **News** (`v0.4.6`) — BBC World News RSS reader
 - **Notes** (`v1.0.2`) — Lightweight glass sticky note with auto-save & popup editor
 - **Pomodoro** (`v1.1.3`) — Focus & break Pomodoro timer (25/5 min)
 - **Sunmoon** (`v1.0.4`) — Daylight arc, sunrise/sunset, golden hour & live moon phase
 - **Sysmon** (`v1.2.3`) — Live CPU, RAM, disk & uptime monitor (zero dependencies)
 - **Timer** (`v1.0.0`) — Dual-mode stopwatch with laps & countdown timer presets
-- **Todo** (`v1.0.2`) — Lightweight glass checklist with persistent tasks & quick-add
+- **Todo** (`v1.0.3`) — Lightweight glass checklist with persistent tasks & quick-add
 - **Volume** (`v1.0.0`) — Pure-Win32 vertical master volume slider & mute toggle (zero dependencies)
 - **Wallpaper** (`v1.3.4`) — Quick desktop remote for the built-in Wallpaper Manager
 - **Weather** (`v0.5.3`) — Editorial glass weather with vector icons, feels-like, humidity & wind

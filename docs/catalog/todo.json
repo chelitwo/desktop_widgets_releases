@@ -1,12 +1,17 @@
 {
-    "tag": "v0.7.0",
+    "tag": "v0.8.3",
     "filename": "widget_todo.zip",
-    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_todo.zip",
-    "sha256": "222d42f0b9c770807ab25320367255b904ab4e7955aca7566ff5c6766073b46f",
-    "size": 188372,
-    "version": "1.0.2",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.3/widget_todo.zip",
+    "sha256": "219e705a397a5b83e7fa3719ba8dac1c3155755db56d9ef1b4936ddd20d91604",
+    "size": 188983,
+    "version": "1.0.3",
     "min_app_version": "0.6.0",
     "bundled": false,
     "description": "Lightweight glass checklist with persistent tasks & quick-add",
-    "pyd_sha256": "de023ea7240f17d605fc5dd3097245cc23adee35b76d7d57807545fb29b47e1a"
+    "default_size": [
+        260,
+        260
+    ],
+    "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/todo.png",
+    "pyd_sha256": "2d8d9a58f749c9f7a13c4d44783ff9ec7196efbbe5eefa4abdc1cb9260333bd4"
 }

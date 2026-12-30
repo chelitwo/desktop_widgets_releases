@@ -54,11 +54,11 @@
             "pyd_sha256": "83f47efbe7cab688823ed56378f9ca43b80c4a3b5350a5227766e87859cdd530"
         },
         "clock": {
-            "tag": "v0.8.1",
+            "tag": "v0.8.3",
             "filename": "widget_clock.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.1/widget_clock.zip",
-            "sha256": "2de51305f78cbe44c9e63e448aab3e048534ce1f6373011c74e764996540a5ce",
-            "size": 133509,
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.3/widget_clock.zip",
+            "sha256": "e98e2cb576701d5c36b7ac2c8370a9e7dfe45b5b886308df1759c9333aeb58b1",
+            "size": 133510,
             "version": "0.4.3",
             "min_app_version": "0.4.0",
             "bundled": true,
@@ -68,24 +68,24 @@
                 120
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/clock.png",
-            "pyd_sha256": "ea0bd4382268fe3c4eec2bfc19d64449c3635e65f6d37b1fc4b22a50d76a3fbb"
+            "pyd_sha256": "03021fa592dbc660d5338d6788203626bc8681b382f6cf4c002573879c3d9a4b"
         },
         "counter": {
-            "tag": "v0.7.0",
+            "tag": "v0.8.3",
             "filename": "widget_counter.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_counter.zip",
-            "sha256": "43cece9017abaf7244a38e38faf38dd689eaaef908c88897880bf08b4c0bc766",
-            "size": 164309,
-            "version": "1.0.1",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.3/widget_counter.zip",
+            "sha256": "1d6c32f23b23cd1c1a5d25dfabb2e72e1c17d061899a909ea6b0e8a5928289a2",
+            "size": 164863,
+            "version": "1.0.2",
             "min_app_version": "0.6.0",
             "bundled": false,
             "description": "Minimal glass tally counter with persistent count & custom title",
-            "pyd_sha256": "a70e6422a826ee7899eafdc3fafce61603209389f8035159db187f2049bf6687",
             "default_size": [
                 200,
                 160
             ],
-            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/counter.png"
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/counter.png",
+            "pyd_sha256": "0fd4742e33b3cbb04f808681bcd79beeaeb0b9bf92df2a473dcd6d1444db1e06"
         },
         "media": {
             "tag": "v0.7.2",
@@ -122,12 +122,12 @@
             "pyd_sha256": "e5b12720afc2d4fbce17255c4e2fcdf539a49e92d5ad141bb7f479d61083cdd3"
         },
         "news": {
-            "tag": "v0.8.0",
+            "tag": "v0.8.3",
             "filename": "widget_news.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.0/widget_news.zip",
-            "sha256": "ce46b28f2a9154b1dbd0773a4d10a63a61703638c61c63eb7eca03907b1ff085",
-            "size": 149436,
-            "version": "0.4.5",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.3/widget_news.zip",
+            "sha256": "2a41defbcc69c0e3c775a8678f004c9b9e135afa4a37b7526e1e17b3a8869962",
+            "size": 149981,
+            "version": "0.4.6",
             "min_app_version": "0.4.0",
             "bundled": false,
             "description": "BBC World News RSS reader",
@@ -136,7 +136,7 @@
                 220
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/news.png",
-            "pyd_sha256": "442b60e59434a7fba3be932605913ffc619f0db1748a1b2ad72b6c8104b21c2c"
+            "pyd_sha256": "9715b534371edad0ce8424794d600f1d458f9103aba295e4ff2237f3d66c3489"
         },
         "notes": {
             "tag": "v0.7.0",
@@ -224,21 +224,21 @@
             "pyd_sha256": "4ab514e195cc01ffc0586e5185686bf41c8f25d66644e5f3169d1a0fa5129439"
         },
         "todo": {
-            "tag": "v0.7.0",
+            "tag": "v0.8.3",
             "filename": "widget_todo.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_todo.zip",
-            "sha256": "222d42f0b9c770807ab25320367255b904ab4e7955aca7566ff5c6766073b46f",
-            "size": 188372,
-            "version": "1.0.2",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.3/widget_todo.zip",
+            "sha256": "219e705a397a5b83e7fa3719ba8dac1c3155755db56d9ef1b4936ddd20d91604",
+            "size": 188983,
+            "version": "1.0.3",
             "min_app_version": "0.6.0",
             "bundled": false,
             "description": "Lightweight glass checklist with persistent tasks & quick-add",
-            "pyd_sha256": "de023ea7240f17d605fc5dd3097245cc23adee35b76d7d57807545fb29b47e1a",
             "default_size": [
                 260,
                 260
             ],
-            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/todo.png"
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/todo.png",
+            "pyd_sha256": "2d8d9a58f749c9f7a13c4d44783ff9ec7196efbbe5eefa4abdc1cb9260333bd4"
         },
         "volume": {
             "tag": "v0.8.1",
