@@ -3,8 +3,8 @@
 A lightweight, transparent glass desktop widget shell for Windows.
 
 - **Website:** https://chelitwo.github.io/desktop_widgets_releases/
-- **Download Installer (v0.8.4):** https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/desktop_widgets_installer.exe
-- **Latest App Release:** https://github.com/chelitwo/desktop_widgets_releases/releases/tag/v0.8.4
+- **Download Installer (v0.8.5):** https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/desktop_widgets_installer.exe
+- **Latest App Release:** https://github.com/chelitwo/desktop_widgets_releases/releases/tag/v0.8.5
 - **App Manifest:** https://chelitwo.github.io/desktop_widgets_releases/app_manifest.json
 - **Catalog Manifest:** https://chelitwo.github.io/desktop_widgets_releases/catalog_manifest.json
 
@@ -19,14 +19,14 @@ A lightweight, transparent glass desktop widget shell for Windows.
 
 ## Widgets
 Bundled by default in the installer:
-- **Clock** (`v0.4.3`) — Digital clock & date (double-click for seconds)
+- **Clock** (`v0.4.4`) — Digital clock & date (double-click for seconds)
 
 Available on demand via **Online Catalog**:
 - **Brightness** (`v1.0.0`) — Pure-Win32 vertical brightness slider with auto-brightness toggle (zero dependencies)
-- **Calendar** (`v1.0.3`) — Minimal glass monthly calendar with today highlight & month navigation
+- **Calendar** (`v1.0.4`) — Minimal glass monthly calendar with today highlight & month navigation
 - **Clipboard** (`v1.0.0`) — Live clipboard history with one-click copy (zero dependencies)
 - **Counter** (`v1.0.3`) — Minimal glass tally counter with persistent count & custom title
-- **Media** (`v1.1.5`) — Windows Now Playing & media controls (zero dependencies)
+- **Media** (`v1.1.6`) — Windows Now Playing & media controls (zero dependencies)
 - **Netmon** (`v1.0.2`) — Pure-Win32 live download & upload sparklines with session totals
 - **News** (`v0.4.6`) — BBC World News RSS reader
 - **Notes** (`v1.0.3`) — Lightweight glass sticky note with auto-save & popup editor

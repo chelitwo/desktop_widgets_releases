@@ -20,21 +20,21 @@
             "pyd_sha256": "78befb61ef5e4b74fd941d344a707e00968899dcb5c9ae831bd2dc15bfedc1a4"
         },
         "calendar": {
-            "tag": "v0.7.0",
+            "tag": "v0.8.5",
             "filename": "widget_calendar.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_calendar.zip",
-            "sha256": "6b7dcadde34c22b598576bddc567c3c7361b130030efadef181e4d34fcccf2a3",
-            "size": 171447,
-            "version": "1.0.3",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.5/widget_calendar.zip",
+            "sha256": "5fa9f8bf0f7171c87173c398496dc59de36de04d9d1ff6b309e0b63d9fccc457",
+            "size": 171955,
+            "version": "1.0.4",
             "min_app_version": "0.6.0",
             "bundled": false,
             "description": "Minimal glass monthly calendar with today highlight & month navigation",
-            "pyd_sha256": "e10043a3f1057fd4f8830c499ba2284687ede6d6b6a115606342df46ab5f5400",
             "default_size": [
                 240,
                 220
             ],
-            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/calendar.png"
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/calendar.png",
+            "pyd_sha256": "e273aaa052d5626b0cfe7111d804aff7d3eb7534bad7322417d3208eb02f178b"
         },
         "clipboard": {
             "tag": "v0.7.3",
@@ -54,12 +54,12 @@
             "pyd_sha256": "83f47efbe7cab688823ed56378f9ca43b80c4a3b5350a5227766e87859cdd530"
         },
         "clock": {
-            "tag": "v0.8.4",
+            "tag": "v0.8.5",
             "filename": "widget_clock.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.4/widget_clock.zip",
-            "sha256": "97264ec57a37b7173eab573f73de1c6e3d4e441fd8999b914c80bad9db8ce093",
-            "size": 133510,
-            "version": "0.4.3",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.5/widget_clock.zip",
+            "sha256": "624dea6467a0ec9c1988d5395fac4da47ff13016df67c27975ca4ac905f7c06d",
+            "size": 138675,
+            "version": "0.4.4",
             "min_app_version": "0.4.0",
             "bundled": true,
             "description": "Digital clock & date (double-click for seconds)",
@@ -68,7 +68,7 @@
                 120
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/clock.png",
-            "pyd_sha256": "e14c7996fc7fa46df96a42ba012b2464f35b7db177cc055e5de01ed01c40d6cc"
+            "pyd_sha256": "fd32f90c4e1d28c7bb234a1be6cd62aa26023aa73518ff2d706754f66d889ef2"
         },
         "counter": {
             "tag": "v0.8.4",
@@ -88,12 +88,12 @@
             "pyd_sha256": "246af5695113d24f805f5c52023d4e19c4889b97b2ad53058596501cdf32fb12"
         },
         "media": {
-            "tag": "v0.8.4",
+            "tag": "v0.8.5",
             "filename": "widget_media.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.4/widget_media.zip",
-            "sha256": "e76eabf01e2bae948f9448ed3f11186359df729e806e2731c866580016d38157",
-            "size": 251076,
-            "version": "1.1.5",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.5/widget_media.zip",
+            "sha256": "e2afb210f079bae6ca6b825a90f6d31b0122bc56832be2c0e203e0a2e87a4b5d",
+            "size": 252720,
+            "version": "1.1.6",
             "min_app_version": "0.4.0",
             "bundled": false,
             "description": "Windows Now Playing & media controls (zero dependencies)",
@@ -102,7 +102,7 @@
                 140
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/media.png",
-            "pyd_sha256": "f50e99ea6f2be4af5fe9e1d122614eaeb710d582b6caaa3a2f21471552143ec6"
+            "pyd_sha256": "c03bc7319124d86524219f2cd5e848295acdfffd955fff94c3cf2327d84921a2"
         },
         "netmon": {
             "tag": "v0.7.2",
