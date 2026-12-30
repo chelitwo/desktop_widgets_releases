@@ -2,6 +2,23 @@
     "schema_version": 3,
     "python_tag": "cp314",
     "widgets": {
+        "brightness": {
+            "tag": "v0.8.1",
+            "filename": "widget_brightness.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.1/widget_brightness.zip",
+            "sha256": "1603ded64233d5894648d1fdd3ca26dc9aa4b7385481ed34cd4e636ea23146ab",
+            "size": 195504,
+            "version": "1.0.0",
+            "min_app_version": "0.8.0",
+            "bundled": false,
+            "description": "Pure-Win32 vertical brightness slider with auto-brightness toggle (zero dependencies)",
+            "default_size": [
+                120,
+                240
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/brightness.png",
+            "pyd_sha256": "78befb61ef5e4b74fd941d344a707e00968899dcb5c9ae831bd2dc15bfedc1a4"
+        },
         "calendar": {
             "tag": "v0.7.0",
             "filename": "widget_calendar.zip",
@@ -12,7 +29,12 @@
             "min_app_version": "0.6.0",
             "bundled": false,
             "description": "Minimal glass monthly calendar with today highlight & month navigation",
-            "pyd_sha256": "e10043a3f1057fd4f8830c499ba2284687ede6d6b6a115606342df46ab5f5400"
+            "pyd_sha256": "e10043a3f1057fd4f8830c499ba2284687ede6d6b6a115606342df46ab5f5400",
+            "default_size": [
+                240,
+                220
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/calendar.png"
         },
         "clipboard": {
             "tag": "v0.7.3",
@@ -32,11 +54,11 @@
             "pyd_sha256": "83f47efbe7cab688823ed56378f9ca43b80c4a3b5350a5227766e87859cdd530"
         },
         "clock": {
-            "tag": "v0.8.0",
+            "tag": "v0.8.1",
             "filename": "widget_clock.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.0/widget_clock.zip",
-            "sha256": "129f17deddcf94014ae872dece2bc1a580565348d27438bcc47e939e6a150062",
-            "size": 133511,
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.1/widget_clock.zip",
+            "sha256": "2de51305f78cbe44c9e63e448aab3e048534ce1f6373011c74e764996540a5ce",
+            "size": 133509,
             "version": "0.4.3",
             "min_app_version": "0.4.0",
             "bundled": true,
@@ -46,7 +68,7 @@
                 120
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/clock.png",
-            "pyd_sha256": "03142137ce7467554fdb9cd2788387a2caa80f31dec6c131186f4fbb92400cc1"
+            "pyd_sha256": "ea0bd4382268fe3c4eec2bfc19d64449c3635e65f6d37b1fc4b22a50d76a3fbb"
         },
         "counter": {
             "tag": "v0.7.0",
@@ -58,7 +80,12 @@
             "min_app_version": "0.6.0",
             "bundled": false,
             "description": "Minimal glass tally counter with persistent count & custom title",
-            "pyd_sha256": "a70e6422a826ee7899eafdc3fafce61603209389f8035159db187f2049bf6687"
+            "pyd_sha256": "a70e6422a826ee7899eafdc3fafce61603209389f8035159db187f2049bf6687",
+            "default_size": [
+                200,
+                160
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/counter.png"
         },
         "media": {
             "tag": "v0.7.2",
@@ -121,7 +148,12 @@
             "min_app_version": "0.6.0",
             "bundled": false,
             "description": "Lightweight glass sticky note with auto-save & popup editor",
-            "pyd_sha256": "fa195d75175aa91c6af18eefe96362fffe0133958030182298740aab8c786b5a"
+            "pyd_sha256": "fa195d75175aa91c6af18eefe96362fffe0133958030182298740aab8c786b5a",
+            "default_size": [
+                260,
+                220
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/notes.png"
         },
         "pomodoro": {
             "tag": "v0.7.0",
@@ -133,7 +165,12 @@
             "min_app_version": "0.4.0",
             "bundled": false,
             "description": "Focus & break Pomodoro timer (25/5 min)",
-            "pyd_sha256": "611afc66e07e15b9e6feb812eeaee157fa226bae27889a69203a5904db2c11fb"
+            "pyd_sha256": "611afc66e07e15b9e6feb812eeaee157fa226bae27889a69203a5904db2c11fb",
+            "default_size": [
+                240,
+                200
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/pomodoro.png"
         },
         "sunmoon": {
             "tag": "v0.8.0",
@@ -196,7 +233,29 @@
             "min_app_version": "0.6.0",
             "bundled": false,
             "description": "Lightweight glass checklist with persistent tasks & quick-add",
-            "pyd_sha256": "de023ea7240f17d605fc5dd3097245cc23adee35b76d7d57807545fb29b47e1a"
+            "pyd_sha256": "de023ea7240f17d605fc5dd3097245cc23adee35b76d7d57807545fb29b47e1a",
+            "default_size": [
+                260,
+                260
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/todo.png"
+        },
+        "volume": {
+            "tag": "v0.8.1",
+            "filename": "widget_volume.zip",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.1/widget_volume.zip",
+            "sha256": "7e15fbe7646f9a1a28b39c597c9cfe0e66de29dd05040b02738215c811c46f14",
+            "size": 191694,
+            "version": "1.0.0",
+            "min_app_version": "0.8.0",
+            "bundled": false,
+            "description": "Pure-Win32 vertical master volume slider & mute toggle (zero dependencies)",
+            "default_size": [
+                120,
+                240
+            ],
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/volume.png",
+            "pyd_sha256": "812f423d97ccf1d96ea3ab90ee563f8e89990dc6bd3a98614e5a367119c6f0ef"
         },
         "wallpaper": {
             "tag": "v0.7.2",

@@ -1,0 +1,17 @@
+{
+    "tag": "v0.8.1",
+    "filename": "widget_volume.zip",
+    "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.1/widget_volume.zip",
+    "sha256": "7e15fbe7646f9a1a28b39c597c9cfe0e66de29dd05040b02738215c811c46f14",
+    "size": 191694,
+    "version": "1.0.0",
+    "min_app_version": "0.8.0",
+    "bundled": false,
+    "description": "Pure-Win32 vertical master volume slider & mute toggle (zero dependencies)",
+    "default_size": [
+        120,
+        240
+    ],
+    "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/volume.png",
+    "pyd_sha256": "812f423d97ccf1d96ea3ab90ee563f8e89990dc6bd3a98614e5a367119c6f0ef"
+}

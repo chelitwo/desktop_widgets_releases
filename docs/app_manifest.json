@@ -1,13 +1,13 @@
 {
     "schema_version": 3,
-    "version": "0.8.0",
+    "version": "0.8.1",
     "python_tag": "cp314",
     "app": {
-        "tag": "v0.8.0",
+        "tag": "v0.8.1",
         "filename": "desktop_widgets.dist.zip",
-        "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.0/desktop_widgets.dist.zip",
-        "sha256": "c1c65b45756c04846a41e309f282247c636fab1ddbf86d86655facc5edfd2095",
-        "size": 31480923
+        "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.1/desktop_widgets.dist.zip",
+        "sha256": "1807553a2790e44004b906efd59a21199adf95a7a208025fa5cc32cdf84f89b9",
+        "size": 31484141
     },
     "installer": {
         "tag": "v0.7.2",
