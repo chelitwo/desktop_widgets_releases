@@ -54,10 +54,10 @@
             "pyd_sha256": "83f47efbe7cab688823ed56378f9ca43b80c4a3b5350a5227766e87859cdd530"
         },
         "clock": {
-            "tag": "v0.8.3",
+            "tag": "v0.8.4",
             "filename": "widget_clock.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.3/widget_clock.zip",
-            "sha256": "e98e2cb576701d5c36b7ac2c8370a9e7dfe45b5b886308df1759c9333aeb58b1",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.4/widget_clock.zip",
+            "sha256": "97264ec57a37b7173eab573f73de1c6e3d4e441fd8999b914c80bad9db8ce093",
             "size": 133510,
             "version": "0.4.3",
             "min_app_version": "0.4.0",
@@ -68,16 +68,16 @@
                 120
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/clock.png",
-            "pyd_sha256": "03021fa592dbc660d5338d6788203626bc8681b382f6cf4c002573879c3d9a4b"
+            "pyd_sha256": "e14c7996fc7fa46df96a42ba012b2464f35b7db177cc055e5de01ed01c40d6cc"
         },
         "counter": {
-            "tag": "v0.8.3",
+            "tag": "v0.8.4",
             "filename": "widget_counter.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.3/widget_counter.zip",
-            "sha256": "1d6c32f23b23cd1c1a5d25dfabb2e72e1c17d061899a909ea6b0e8a5928289a2",
-            "size": 164863,
-            "version": "1.0.2",
-            "min_app_version": "0.6.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.4/widget_counter.zip",
+            "sha256": "5c47fd836c15465bcf4756f51f2aa361202fd7e1f3fa8fbb2c13833c9aad488e",
+            "size": 162465,
+            "version": "1.0.3",
+            "min_app_version": "0.8.4",
             "bundled": false,
             "description": "Minimal glass tally counter with persistent count & custom title",
             "default_size": [
@@ -85,15 +85,15 @@
                 160
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/counter.png",
-            "pyd_sha256": "0fd4742e33b3cbb04f808681bcd79beeaeb0b9bf92df2a473dcd6d1444db1e06"
+            "pyd_sha256": "246af5695113d24f805f5c52023d4e19c4889b97b2ad53058596501cdf32fb12"
         },
         "media": {
-            "tag": "v0.7.2",
+            "tag": "v0.8.4",
             "filename": "widget_media.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.2/widget_media.zip",
-            "sha256": "99e090e0385e93439ffe8b20987cf093e4400c406c8c5e9b1b25574860857297",
-            "size": 247504,
-            "version": "1.1.4",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.4/widget_media.zip",
+            "sha256": "e76eabf01e2bae948f9448ed3f11186359df729e806e2731c866580016d38157",
+            "size": 251076,
+            "version": "1.1.5",
             "min_app_version": "0.4.0",
             "bundled": false,
             "description": "Windows Now Playing & media controls (zero dependencies)",
@@ -102,7 +102,7 @@
                 140
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/media.png",
-            "pyd_sha256": "7570d50373318df4cc8fe01dd6bf6aa8a7f04522a77b1954d1f10d78c3f60dd2"
+            "pyd_sha256": "f50e99ea6f2be4af5fe9e1d122614eaeb710d582b6caaa3a2f21471552143ec6"
         },
         "netmon": {
             "tag": "v0.7.2",
@@ -139,21 +139,21 @@
             "pyd_sha256": "9715b534371edad0ce8424794d600f1d458f9103aba295e4ff2237f3d66c3489"
         },
         "notes": {
-            "tag": "v0.7.0",
+            "tag": "v0.8.4",
             "filename": "widget_notes.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.7.0/widget_notes.zip",
-            "sha256": "3c28e62fa6c1852bf1dc862b5c326d9a9c889c221b33ff3878656fce7ec76207",
-            "size": 160195,
-            "version": "1.0.2",
-            "min_app_version": "0.6.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.4/widget_notes.zip",
+            "sha256": "b43b9171b7ba22dbd2d796f796b39835eece9916d28d9ee5a1106400d483b5e1",
+            "size": 158369,
+            "version": "1.0.3",
+            "min_app_version": "0.8.4",
             "bundled": false,
             "description": "Lightweight glass sticky note with auto-save & popup editor",
-            "pyd_sha256": "fa195d75175aa91c6af18eefe96362fffe0133958030182298740aab8c786b5a",
             "default_size": [
                 260,
                 220
             ],
-            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/notes.png"
+            "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/notes.png",
+            "pyd_sha256": "eb05b75bce2e2810312b72f66ad4e6519afff4bd98b5c11438de391cfea52126"
         },
         "pomodoro": {
             "tag": "v0.7.0",
@@ -224,13 +224,13 @@
             "pyd_sha256": "4ab514e195cc01ffc0586e5185686bf41c8f25d66644e5f3169d1a0fa5129439"
         },
         "todo": {
-            "tag": "v0.8.3",
+            "tag": "v0.8.4",
             "filename": "widget_todo.zip",
-            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.3/widget_todo.zip",
-            "sha256": "219e705a397a5b83e7fa3719ba8dac1c3155755db56d9ef1b4936ddd20d91604",
-            "size": 188983,
-            "version": "1.0.3",
-            "min_app_version": "0.6.0",
+            "url": "https://github.com/chelitwo/desktop_widgets_releases/releases/download/v0.8.4/widget_todo.zip",
+            "sha256": "8b6d309db91f2325c8cdc7ec512b2f2fee4dd8b3622583f25929655f21e1d3c6",
+            "size": 185819,
+            "version": "1.0.4",
+            "min_app_version": "0.8.4",
             "bundled": false,
             "description": "Lightweight glass checklist with persistent tasks & quick-add",
             "default_size": [
@@ -238,7 +238,7 @@
                 260
             ],
             "preview_url": "https://chelitwo.github.io/desktop_widgets_releases/catalog/previews/todo.png",
-            "pyd_sha256": "2d8d9a58f749c9f7a13c4d44783ff9ec7196efbbe5eefa4abdc1cb9260333bd4"
+            "pyd_sha256": "8f979abb56ecd60e991116d20f29a0cdc24d0f8739eb1453dbc2100d0d7792b1"
         },
         "volume": {
             "tag": "v0.8.1",
